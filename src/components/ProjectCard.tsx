@@ -23,10 +23,10 @@ export default function ProjectCard({ project }: { project: Project }) {
                 src={project.icon || translatedProject.cover}
                 alt={translatedProject.title}
                 fill
-                className={`object-cover transition-transform duration-300 ${
+                className={`object-cover ${
                   project.icon 
-                    ? 'object-center scale-125 group-hover:scale-135' 
-                    : 'object-cover group-hover:scale-105'
+                    ? 'object-center scale-125' 
+                    : 'object-cover'
                 }`}
                 sizes="(max-width: 640px) 100vw, (max-width: 768px) 192px, (max-width: 1024px) 128px, 144px"
                 unoptimized={project.icon?.endsWith('.gif')}

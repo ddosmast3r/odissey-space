@@ -85,13 +85,12 @@ export default function AboutPage() {
         <div>
           <div className="flex justify-center mb-8">
             <div className="w-80">
-              <div className="relative group mb-8">
+              <div className="relative mb-8">
                 <img 
                   src="/images/me/0B0B74CA-AC27-43E7-B5A8-FAD343D9A46F_1_105_c.jpeg" 
                   alt="Profile photo" 
-                  className="w-full rounded-lg shadow-xl border-2 border-green-500 transform transition-transform duration-300 group-hover:scale-105"
+                  className="w-full rounded-lg shadow-xl border-2 border-green-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>
               
               {/* Education Section under photo */}
@@ -124,7 +123,7 @@ export default function AboutPage() {
         </div>
         <div className="flex justify-center mb-4">
           <div className="w-64">
-            <div className="relative group mb-4">
+            <div className="relative mb-4">
               <img 
                 src="/images/me/0B0B74CA-AC27-43E7-B5A8-FAD343D9A46F_1_105_c.jpeg" 
                 alt="Profile photo" 
@@ -218,21 +217,27 @@ export default function AboutPage() {
 
       {/* Background Section - Full Width */}
       <div className="frosted-glass rounded-lg p-8 mb-16">
-        <h2 className="text-2xl font-bold mb-6 text-center">{t('about.background')}</h2>
+        <h2 className="text-2xl font-bold mb-6">{t('about.background')}</h2>
         <div className="max-w-4xl mx-auto space-y-4 text-lg opacity-90">
           <p>
-            {t('about.backgroundText1')}
+            {t('about.backgroundText1').split('**').map((text, index) => 
+              index % 2 === 1 ? <strong key={index} className="font-semibold text-blue-600 dark:text-blue-400">{text}</strong> : text
+            )}
           </p>
           <p>
-            {t('about.backgroundText2')}
+            {t('about.backgroundText2').split('**').map((text, index) => 
+              index % 2 === 1 ? <strong key={index} className="font-semibold text-blue-600 dark:text-blue-400">{text}</strong> : text
+            )}
           </p>
         </div>
       </div>
 
-      <div className="text-center frosted-glass rounded-lg p-8">
-        <h2 className="text-2xl font-bold mb-4">{t('about.workTogether')}</h2>
-        <p className="text-lg opacity-80 mb-6 max-w-2xl mx-auto">
-          {t('about.workTogetherText')}
+      <div className="frosted-glass rounded-lg p-8">
+        <h2 className="text-2xl font-bold mb-6">{t('about.workTogether')}</h2>
+        <p className="text-lg opacity-90 mb-6 max-w-4xl">
+          {t('about.workTogetherText').split('**').map((text, index) => 
+            index % 2 === 1 ? <strong key={index} className="font-semibold text-green-600 dark:text-green-400">{text}</strong> : text
+          )}
         </p>
         <div className="flex justify-center gap-4 flex-wrap">
           <a href="mailto:contact@odissey.space" className="px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors">

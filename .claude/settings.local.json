@@ -21,7 +21,8 @@
       "Bash(cp:*)",
       "Bash(node:*)",
       "Bash(del test-parser.js simple-test.js)",
-      "Bash(rm:*)"
+      "Bash(rm:*)",
+      "Bash(sshpass:*)"
     ],
     "deny": [],
     "ask": []

@@ -5,7 +5,7 @@ workPeriod: "February 2022 - September 2022"
 projectType: "professional"
 disciplines: ["Level Design", "Technical Design", "Unity", "Tiled Editor"]
 description: "My first commercial project as Level Designer and Technical Designer, creating 40+ locations and implementing enemy AI logic"
-cover: "/images/stint/cover.jpg"
+cover: "/images/covers/cover-stint.jpg"
 url: "https://store.steampowered.com/app/1756060/Stint_Rift_Apart/?l=russian"
 company: "Bears Com Games"
 platforms: ["PC", "Steam"]
@@ -135,20 +135,146 @@ status: "Released"
   </div>
 </div>
 
-<div className="frosted-glass my-12 p-8 bg-gradient-to-br from-purple-50 to-blue-50 dark:from-purple-900/20 dark:to-blue-900/20 rounded-lg border-2 border-dashed border-purple-200 dark:border-purple-700 transition-all duration-300 hover:shadow-lg hover:scale-105">
-  <div className="text-center">
+import ImageGallery from '@/components/ImageGallery';
+
+<div className="frosted-glass my-12 p-8 bg-gradient-to-br from-purple-50 to-blue-50 dark:from-purple-900/20 dark:to-blue-900/20 rounded-lg border-2 border-purple-200/40 dark:border-purple-700/40 transition-all duration-300 hover:shadow-lg hover:scale-105">
+  <div className="text-center mb-6">
     <div className="text-6xl mb-4">🗺️</div>
     <h3 className="text-2xl font-bold mb-4 text-purple-700 dark:text-purple-300">Level Design Showcase</h3>
     <div className="text-lg opacity-80 mb-6 max-w-2xl mx-auto">
       Gallery of original level layouts and design documentation from Stint: Rift Apart. 
-      Featuring maps created in Tiled editor and implementation notes.
+      Featuring maps created in Tiled editor and various level concepts.
     </div>
-    <div className="bg-purple-100 dark:bg-purple-900/30 rounded-lg p-4 inline-block">
-      <div className="text-sm font-medium text-purple-700 dark:text-purple-300">
-        📋 Portfolio Section - Content Coming Soon
+  </div>
+  
+  <ImageGallery 
+    images={[
+      {
+        src: "/images/covers/cover-stint.jpg",
+        alt: "Stint - Project Cover", 
+        caption: "Stint: Rift Apart - Project overview and cover art"
+      },
+      {
+        src: "/images/stint/Bunker (Stint).png",
+        alt: "Stint - Bunker Level",
+        caption: "Bunker level design - Underground facility layout with strategic positioning"
+      },
+      {
+        src: "/images/stint/Castle (Stint).png",
+        alt: "Stint - Castle Level",
+        caption: "Castle level design - Medieval fortress with multiple entry points and defensive positions"
+      },
+      {
+        src: "/images/stint/Mixed (Stint).png",
+        alt: "Stint - Mixed Environment",
+        caption: "Mixed environment level - Combining different architectural styles and gameplay elements"
+      },
+      {
+        src: "/images/stint/Mixed 2 (Stint).png",
+        alt: "Stint - Mixed Environment 2",
+        caption: "Alternative mixed environment design - Varied terrain with multiple gameplay zones"
+      },
+      {
+        src: "/images/stint/Future10.png",
+        alt: "Stint - Future Level 10",
+        caption: "Future-themed level design - Advanced technological environment"
+      },
+      {
+        src: "/images/stint/Future_001.png",
+        alt: "Stint - Future Level 1",
+        caption: "Future level progression area 1 - Early gameplay challenges"
+      },
+      {
+        src: "/images/stint/Future_002.png",
+        alt: "Stint - Future Level 2",
+        caption: "Future level progression area 2 - Intermediate challenges and exploration"
+      },
+      {
+        src: "/images/stint/Future_003.png",
+        alt: "Stint - Future Level 3",
+        caption: "Future level progression area 3 - Advanced gameplay mechanics introduction"
+      },
+      {
+        src: "/images/stint/Future_004.png",
+        alt: "Stint - Future Level 4",
+        caption: "Future level progression area 4 - Complex navigation and puzzle elements"
+      },
+      {
+        src: "/images/stint/Future_006.png",
+        alt: "Stint - Future Level 6",
+        caption: "Future level progression area 6 - Strategic positioning and environmental hazards"
+      },
+      {
+        src: "/images/stint/Future_007.png",
+        alt: "Stint - Future Level 7",
+        caption: "Future level progression area 7 - Advanced enemy placement and tactics"
+      },
+      {
+        src: "/images/stint/Future_008.png",
+        alt: "Stint - Future Level 8",
+        caption: "Future level progression area 8 - Complex multi-path navigation"
+      },
+      {
+        src: "/images/stint/Future_009.png",
+        alt: "Stint - Future Level 9",
+        caption: "Future level progression area 9 - End-game challenges and final objectives"
+      }
+    ]}
+  />
+</div>
+
+<div className="frosted-glass my-12 p-8 bg-gradient-to-br from-blue-50 to-green-50 dark:from-blue-900/20 dark:to-green-900/20 rounded-lg border-2 border-blue-200/40 dark:border-blue-700/40 transition-all duration-300 hover:shadow-lg hover:scale-105">
+  <div className="text-center mb-6">
+    <div className="text-6xl mb-4">🎬</div>
+    <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-300">Development Videos</h3>
+    <div className="text-lg opacity-80 mb-6 max-w-2xl mx-auto">
+      Behind-the-scenes development footage showcasing level design process and gameplay testing.
+    </div>
+  </div>
+  
+  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-blue-500/20 shadow-lg hover:border-blue-500/40 transition-all duration-300">
+      <video
+        controls
+        className="w-full h-auto object-contain"
+        preload="metadata"
+      >
+        <source src="/images/stint/Rec 0017.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <div className="p-3">
+        <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">Development Video 1</h4>
+        <p className="text-xs text-gray-600 dark:text-gray-400">Level design and testing process</p>
       </div>
-      <div className="text-xs opacity-70 mt-1">
-        Level mockups, design documents, and implementation screenshots
+    </div>
+    
+    <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-blue-500/20 shadow-lg hover:border-blue-500/40 transition-all duration-300">
+      <video
+        controls
+        className="w-full h-auto object-contain"
+        preload="metadata"
+      >
+        <source src="/images/stint/Rec 0019.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <div className="p-3">
+        <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">Development Video 2</h4>
+        <p className="text-xs text-gray-600 dark:text-gray-400">Gameplay testing and level iteration</p>
+      </div>
+    </div>
+    
+    <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-blue-500/20 shadow-lg hover:border-blue-500/40 transition-all duration-300">
+      <video
+        controls
+        className="w-full h-auto object-contain"
+        preload="metadata"
+      >
+        <source src="/images/stint/Rec 0020.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <div className="p-3">
+        <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">Development Video 3</h4>
+        <p className="text-xs text-gray-600 dark:text-gray-400">Final implementation and polish</p>
       </div>
     </div>
   </div>

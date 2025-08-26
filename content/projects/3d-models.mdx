@@ -1,96 +1,105 @@
 ---
-title: "3D Models Collection"
+title: "PicoCad Collection"
 year: 2024
 projectType: "personal"
 disciplines: ["Pixel-Art", "picoCAD", "Modeling", "Low-poly"]
-description: "Personal collection of 3D models created in Blender, featuring characters, environments, and various objects"
+description: "Personal collection of 3D models created in picoCAD, featuring low-poly characters, environments, and various pixel-art objects showcased through animated previews"
 icon: "/images/3d-models/icon.gif"
 status: "Ongoing"
 ---
 
-<div className="mb-6 p-4 bg-gradient-to-r from-yellow-100 to-orange-100 dark:from-yellow-900/30 dark:to-orange-900/30 border-l-4 border-yellow-500 rounded-lg shadow-sm">
-  <div className="flex items-center space-x-3">
-    <div className="text-2xl">🚧</div>
-    <div>
-      <h4 className="font-semibold text-yellow-800 dark:text-yellow-200 mb-1">
-        Work in Progress
-      </h4>
-      <div className="text-sm text-yellow-700 dark:text-yellow-300">
-        The 3D viewer is under active development. Currently available in 2D mode for model preview.
-        Full 3D rendering requires WebGL support in your browser.
-      </div>
-    </div>
-  </div>
-</div>
-
 <div className="my-8">
   <div className="text-center">
     <div className="text-6xl mb-4">🎨</div>
-    <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-300">3D Models Showcase</h3>
+    <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-300">PicoCad 3D Models</h3>
     <div className="text-lg opacity-80 mb-6 max-w-2xl mx-auto">
-      Gallery of 3D models and artwork created using Blender. 
-      Featuring character designs, environment pieces, and various artistic experiments.
-    </div>
-    <div className="bg-blue-100 dark:bg-blue-900/30 rounded-lg p-4 inline-block">
-      <div className="text-sm font-medium text-blue-700 dark:text-blue-300">
-        🔬 PicoCad Viewer (Beta)
-      </div>
-      <div className="text-xs opacity-70 mt-1">
-        View .txt picoCAD models • 2D/3D modes
-      </div>
+      Gallery of 3D models created in picoCAD, showcased through animated GIF previews. 
+      Featuring low-poly characters, environments, and pixel-art objects in motion.
     </div>
   </div>
 </div>
 
-<div className="frosted-glass p-6 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 my-8">
+<div className="frosted-glass p-6 rounded-lg my-8">
   <h2 className="text-2xl font-bold mb-4 text-gray-700 dark:text-gray-300">Project Overview</h2>
   <div className="text-base leading-relaxed">
-    A personal collection of 3D models and artwork created using Blender. This ongoing project showcases my exploration of 3D modeling techniques, character design, and environment creation as a creative outlet and skill development exercise.
+    A personal collection of 3D models created in picoCAD, showcasing low-poly modeling techniques and pixel-art aesthetics. 
+    This ongoing project explores character design, environment creation, and various artistic experiments in the distinctive picoCAD style.
   </div>
 </div>
 
-<div className="frosted-glass p-6 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 my-8">
-  <h2 className="text-2xl font-bold mb-6 text-gray-700 dark:text-gray-300">🔬 Interactive PicoCad Viewer (Beta)</h2>
-  <div className="text-base leading-relaxed mb-6">
-    Experimental web viewer for PicoCad models. Load .txt files and explore 3D model structures. 
-    Depending on WebGL support, displays either full 3D rendering or 2D wireframe with model information.
+<div className="frosted-glass-static rounded-2xl p-4 my-8 transition-all duration-300 hover:shadow-lg border border-green-500/20 hover:border-green-500/40">
+  <div className="mb-4">
+    <h3 className="text-xl md:text-2xl font-bold text-gray-700 dark:text-gray-300 mb-2">
+      3D Models Gallery
+    </h3>
+    <div className="text-sm md:text-base text-gray-600 dark:text-gray-400 leading-relaxed">
+      Animated previews of picoCAD models showing different angles and details
+    </div>
   </div>
   
-  <PicoCadViewer 
-    width={800} 
-    height={600} 
-    className="w-full"
-  />
+  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-green-500/20 shadow-lg hover:border-green-500/40 transition-all duration-300">
+      <img
+        src="/images/3d-models/icon.gif"
+        alt="PicoCad Model Preview 1"
+        className="w-full h-auto object-contain"
+      />
+      <div className="p-3">
+        <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">Model Preview</h4>
+        <p className="text-xs text-gray-600 dark:text-gray-400">Low-poly picoCAD creation</p>
+      </div>
+    </div>
+    
+    <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-green-500/20 shadow-lg hover:border-green-500/40 transition-all duration-300">
+      <div className="w-full aspect-square bg-gradient-to-br from-blue-100 to-blue-200 dark:from-blue-900/30 dark:to-blue-800/30 flex items-center justify-center">
+        <span className="text-4xl opacity-50">🎮</span>
+      </div>
+      <div className="p-3">
+        <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">Coming Soon</h4>
+        <p className="text-xs text-gray-600 dark:text-gray-400">More models being added</p>
+      </div>
+    </div>
+    
+    <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-green-500/20 shadow-lg hover:border-green-500/40 transition-all duration-300">
+      <div className="w-full aspect-square bg-gradient-to-br from-purple-100 to-purple-200 dark:from-purple-900/30 dark:to-purple-800/30 flex items-center justify-center">
+        <span className="text-4xl opacity-50">🏠</span>
+      </div>
+      <div className="p-3">
+        <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">Coming Soon</h4>
+        <p className="text-xs text-gray-600 dark:text-gray-400">Environment models</p>
+      </div>
+    </div>
+  </div>
 </div>
 
 <div className="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
   <div className="frosted-glass rounded-lg p-6 bg-gradient-to-br from-blue-50 to-blue-100 dark:from-blue-900/20 dark:to-blue-800/20 transition-all duration-300 hover:shadow-lg hover:scale-105">
     <h4 className="font-semibold text-lg mb-3 text-blue-700 dark:text-blue-300">🎭 Character Modeling</h4>
     <ul className="space-y-2 text-sm">
-      <li>• Stylized character designs and concepts</li>
-      <li>• Low-poly and high-poly modeling techniques</li>
-      <li>• Character rigging and basic animation</li>
-      <li>• Texture painting and material creation</li>
+      <li>• Low-poly character designs in picoCAD style</li>
+      <li>• Pixel-art texturing and aesthetic choices</li>
+      <li>• Simple character animations and poses</li>
+      <li>• Retro-inspired design concepts</li>
     </ul>
   </div>
   
   <div className="frosted-glass rounded-lg p-6 bg-gradient-to-br from-green-50 to-green-100 dark:from-green-900/20 dark:to-green-800/20 transition-all duration-300 hover:shadow-lg hover:scale-105">
     <h4 className="font-semibold text-lg mb-3 text-green-700 dark:text-green-300">🏘️ Environment Art</h4>
     <ul className="space-y-2 text-sm">
-      <li>• Architectural modeling and scene composition</li>
-      <li>• Natural environment creation (trees, rocks, terrain)</li>
-      <li>• Lighting setup and atmosphere design</li>
-      <li>• Modular asset creation for game environments</li>
+      <li>• Simple architectural structures and buildings</li>
+      <li>• Low-poly environmental objects and props</li>
+      <li>• Minimalist scene composition</li>
+      <li>• Pixel-perfect geometric designs</li>
     </ul>
   </div>
   
   <div className="frosted-glass rounded-lg p-6 bg-gradient-to-br from-purple-50 to-purple-100 dark:from-purple-900/20 dark:to-purple-800/20 transition-all duration-300 hover:shadow-lg hover:scale-105">
     <h4 className="font-semibold text-lg mb-3 text-purple-700 dark:text-purple-300">⚙️ Technical Skills</h4>
     <ul className="space-y-2 text-sm">
-      <li>• Blender workflow optimization and shortcuts</li>
-      <li>• UV mapping and texture optimization</li>
-      <li>• Node-based material creation</li>
-      <li>• Render engine comparison (Cycles vs EEVEE)</li>
+      <li>• picoCAD modeling workflow and techniques</li>
+      <li>• Low-poly optimization and polygon efficiency</li>
+      <li>• Pixel-art texture creation and application</li>
+      <li>• Animation and rotation previews</li>
     </ul>
   </div>
 </div>
@@ -98,7 +107,7 @@ status: "Ongoing"
 <div className="frosted-glass p-6 bg-gradient-to-r from-amber-50 to-orange-50 dark:from-amber-900/20 dark:to-orange-900/20 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 my-8">
   <h4 className="font-semibold text-lg mb-3 text-amber-700 dark:text-amber-300">🎯 Creative Process</h4>
   <div className="text-sm leading-relaxed">
-    My 3D modeling process focuses on learning through experimentation and iteration. Each model serves as an opportunity to explore new techniques, from basic mesh modeling to advanced sculpting and procedural material creation. The goal is to develop a versatile skill set applicable to both game development and artistic expression.
+    My picoCAD modeling approach emphasizes simplicity and charm through low-poly aesthetics. Each model explores the unique constraints and creative possibilities of the picoCAD platform, focusing on clean geometry, pixel-perfect textures, and expressive character through minimal polygons.
   </div>
 </div>
 
@@ -108,17 +117,17 @@ status: "Ongoing"
     <div>
       <h4 className="font-semibold text-lg mb-3 text-blue-600 dark:text-blue-400">🛠️ Primary Tools</h4>
       <ul className="space-y-2 text-sm">
-        <li><strong>Blender 3D:</strong> Main modeling and animation software</li>
-        <li><strong>Substance Painter:</strong> Advanced texturing workflows</li>
-        <li><strong>GIMP/Photoshop:</strong> Texture editing and post-processing</li>
+        <li><strong>picoCAD:</strong> Main 3D modeling tool for low-poly creation</li>
+        <li><strong>GIF Creation:</strong> Animation tools for model previews</li>
+        <li><strong>Pixel Art Tools:</strong> Texture creation and color palette work</li>
       </ul>
     </div>
     <div>
       <h4 className="font-semibold text-lg mb-3 text-green-600 dark:text-green-400">⚡ Specializations</h4>
       <ul className="space-y-2 text-sm">
-        <li><strong>Stylized Art:</strong> Cartoon and game-ready asset creation</li>
-        <li><strong>Low-Poly Design:</strong> Optimized models for real-time applications</li>
-        <li><strong>Procedural Materials:</strong> Node-based shader development</li>
+        <li><strong>Pixel Art 3D:</strong> Combining 2D pixel aesthetics with 3D form</li>
+        <li><strong>Low-Poly Design:</strong> Maximum expression through minimal geometry</li>
+        <li><strong>Animated Previews:</strong> GIF animations showcasing model details</li>
       </ul>
     </div>
   </div>
@@ -147,7 +156,7 @@ status: "Ongoing"
   
   <div className="mt-6 p-4 bg-gradient-to-r from-green-50 to-green-100 dark:from-green-900/20 dark:to-green-800/20 rounded-lg border border-green-200 dark:border-green-700">
     <div className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">
-      This <strong>3D Models Collection</strong> represents my ongoing journey in 3D art creation, combining technical skill development with creative expression to build a diverse portfolio of digital artwork.
+      This <strong>PicoCad Collection</strong> represents my exploration of low-poly 3D modeling, combining the charm of pixel art with three-dimensional form to create a unique aesthetic that celebrates simplicity and creativity.
     </div>
   </div>
 </div>
