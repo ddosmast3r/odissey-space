@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Home",
-    "about": "About",
+    "about": "About Me",
     "projects": "Projects",
     "contact": "Contact"
   },
@@ -46,11 +46,11 @@
     "workingOn": "Currently working on some exciting experiments!"
   },
   "about": {
-    "title": "About",
+    "title": "About Me",
     "description": "Passionate game developer and level designer with expertise in creating immersive gaming experiences.",
     "background": "Background",
-    "backgroundText1": "I'm a dedicated game developer specializing in level design and technical implementation. My passion lies in crafting engaging gameplay experiences that challenge and delight players.",
-    "backgroundText2": "With experience in both professional and personal projects, I bring creativity and technical expertise to every challenge I tackle.",
+    "backgroundText1": "Game developer specializing in **Level Design** and **Technical Implementation**. I focus on creating gameplay experiences that are both challenging and engaging for players.",
+    "backgroundText2": "Currently working on **commercial projects** while exploring personal experiments in **Game Mechanics** and **Level Architecture**. I combine creative vision with technical problem-solving to deliver polished gaming experiences.",
     "skillsTitle": "Skills & Expertise",
     "gameDevTitle": "Game Development",
     "technicalTitle": "Technical Skills",
@@ -58,7 +58,7 @@
     "educationUniversity": "SUAI, Saint Petersburg",
     "educationDegree": "Business Informatics, Bachelor's Degree (2018-2022)",
     "workTogether": "Let's Work Together",
-    "workTogetherText": "I'm always interested in new opportunities and collaborations. Whether it's a commercial project or an innovative experiment, let's create something amazing.",
+    "workTogetherText": "Always open to **new opportunities** and **collaborations**. Whether it's a **commercial project** or an **innovative experiment**, let's create something amazing together.",
     "getInTouch": "Get In Touch",
     "downloadResume": "Download Resume"
   },

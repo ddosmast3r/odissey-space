@@ -1,12 +1,13 @@
 import { Project } from './projects';
 import { Language } from '@/contexts/LanguageContext';
 
-type ProjectTranslationKey = 'sherlock' | 'empire' | 'stint';
+type ProjectTranslationKey = 'sherlock' | 'empire' | 'stint' | 'twinTemples';
 
 const projectKeyMap: Record<string, ProjectTranslationKey> = {
   'sherlock-hidden-match-3': 'sherlock',
   'empire-of-vampire': 'empire',
-  'stint-rift-apart': 'stint'
+  'stint-rift-apart': 'stint',
+  'twin-temples': 'twinTemples'
 };
 
 export function getProjectTranslationKey(slug: string): ProjectTranslationKey | null {

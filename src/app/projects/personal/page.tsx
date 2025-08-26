@@ -1,5 +1,5 @@
 import { getAllProjects } from "@/lib/projects";
-import PersonalProjectsPage from "@/components/PersonalProjectsPage";
+import PersonalProjectsPageNew from "@/components/PersonalProjectsPageNew";
 
 export const metadata = {
   title: "Personal Projects",
@@ -8,7 +8,7 @@ export const metadata = {
 export default function Page() {
   const projects = getAllProjects().filter((p) => p.projectType === "personal");
   
-  return <PersonalProjectsPage projects={projects} />;
+  return <PersonalProjectsPageNew projects={projects} />;
 }
 
 

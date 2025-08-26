@@ -67,7 +67,7 @@ export default function HomePage({ featured }: HomePageProps) {
                           src={translatedProject.cover}
                           alt={translatedProject.title}
                           fill
-                          className="object-cover group-hover:scale-105 transition-transform duration-300"
+                          className="object-cover"
                           sizes="64px"
                         />
                       </div>
