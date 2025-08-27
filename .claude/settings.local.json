@@ -22,7 +22,13 @@
       "Bash(node:*)",
       "Bash(del test-parser.js simple-test.js)",
       "Bash(rm:*)",
-      "Bash(sshpass:*)"
+      "Bash(sshpass:*)",
+      "Bash(npx @squoosh/cli:*)",
+      "Bash(npm install:*)",
+      "Bash(imagemin:*)",
+      "Bash(identify:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(sharp resize:*)"
     ],
     "deny": [],
     "ask": []

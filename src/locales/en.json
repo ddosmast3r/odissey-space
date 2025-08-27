@@ -88,6 +88,28 @@
     "stint": {
       "title": "Stint: Rift Apart",
       "description": "My first commercial project as Level Designer and Technical Designer, creating 40+ locations and implementing enemy AI logic"
+    },
+    "rocket": {
+      "title": "Rocket",
+      "description": "My first Unity game project - a platformer where I learned programming fundamentals, prefab systems, and basic level design principles",
+      "content": {
+        "galleryTitle": "Game Screenshots",
+        "galleryDescription": "Gallery of screenshots from the Rocket game, showcasing gameplay, levels and core mechanics.",
+        "projectDescription": "Project Description",
+        "projectText": "My first game created in Unity, during which I learned to work with the engine and write code in C#. The player controls a small rocket, whose goal is to fly from point A to point B, conserving fuel and not colliding with obstacles.",
+        "gameFeatures": "Game Features",
+        "feature1Title": "5 unique levels",
+        "feature1Description": "Gradually increasing difficulty for smooth learning",
+        "feature2Title": "Rocket control",
+        "feature2Description": "Requires precision and accuracy from the player",
+        "feature3Title": "Various obstacles",
+        "feature3Description": "Different barriers to overcome",
+        "feature4Title": "First steps atmosphere",
+        "feature4Description": "Simple but engaging game",
+        "goalTitle": "Goal",
+        "goalDescription": "Deliver the rocket to the finish platform, training reaction, attention and control",
+        "downloadButton": "📥 Download on GitHub"
+      }
     }
   }
 }

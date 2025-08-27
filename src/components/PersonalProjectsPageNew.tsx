@@ -63,74 +63,104 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
       name: 'Stint Levels',
       images: [
         {
-          src: "/images/covers/cover-stint.jpg",
-          alt: "Stint - Project Cover",
-          caption: "Stint project overview and cover art"
-        },
-        {
-          src: "/images/stint/Bunker (Stint).png",
+          src: "/images/stint/optimized/Bunker (Stint)-resized.webp",
           alt: "Stint - Bunker Level",
           caption: "Bunker level design for Stint project"
         },
         {
-          src: "/images/stint/Castle (Stint).png",
+          src: "/images/stint/optimized/Castle (Stint)-resized.webp",
           alt: "Stint - Castle Level",
           caption: "Castle level design for Stint project"
         },
         {
-          src: "/images/stint/Mixed (Stint).png",
+          src: "/images/stint/optimized/Mixed (Stint)-resized.webp",
           alt: "Stint - Mixed Environment",
           caption: "Mixed environment level for Stint project"
         },
         {
-          src: "/images/stint/Mixed 2 (Stint).png",
+          src: "/images/stint/optimized/Mixed 2 (Stint)-resized.webp",
           alt: "Stint - Mixed Environment 2",
           caption: "Alternative mixed environment design"
         },
         {
-          src: "/images/stint/Future10.png",
+          src: "/images/stint/optimized/Future10-resized.webp",
           alt: "Stint - Future Level 10",
           caption: "Future-themed level design"
         },
         {
-          src: "/images/stint/Future_001.png",
+          src: "/images/stint/optimized/Future_001-resized.webp",
           alt: "Stint - Future Level 1",
           caption: "Future level progression area 1"
         },
         {
-          src: "/images/stint/Future_002.png",
+          src: "/images/stint/optimized/Future_002-resized.webp",
           alt: "Stint - Future Level 2",
           caption: "Future level progression area 2"
         },
         {
-          src: "/images/stint/Future_003.png",
+          src: "/images/stint/optimized/Future_003-resized.webp",
           alt: "Stint - Future Level 3",
           caption: "Future level progression area 3"
         },
         {
-          src: "/images/stint/Future_004.png",
+          src: "/images/stint/optimized/Future_004-resized.webp",
           alt: "Stint - Future Level 4",
           caption: "Future level progression area 4"
         },
         {
-          src: "/images/stint/Future_006.png",
+          src: "/images/stint/optimized/Future_006-resized.webp",
           alt: "Stint - Future Level 6",
           caption: "Future level progression area 6"
         },
         {
-          src: "/images/stint/Future_007.png",
+          src: "/images/stint/optimized/Future_007-resized.webp",
           alt: "Stint - Future Level 7",
           caption: "Future level progression area 7"
         },
         {
-          src: "/images/stint/Future_008.png",
+          src: "/images/stint/optimized/Future_008-resized.webp",
           alt: "Stint - Future Level 8",
           caption: "Future level progression area 8"
         },
         {
-          src: "/images/stint/Future_009.png",
+          src: "/images/stint/optimized/Future_009-resized.webp",
           alt: "Stint - Future Level 9",
           caption: "Future level progression area 9"
+        }
+      ]
+    },
+    'rocket': {
+      name: 'Rocket',
+      images: [
+        {
+          src: "/images/rocket/optimized/Screenshot_1-optimized.webp",
+          alt: "Rocket - Screenshot 1",
+          caption: "Rocket game interface and main menu"
+        },
+        {
+          src: "/images/rocket/optimized/Screenshot_2-optimized.webp",
+          alt: "Rocket - Screenshot 2", 
+          caption: "Rocket gameplay mechanics and controls"
+        },
+        {
+          src: "/images/rocket/optimized/Screenshot_3-optimized.webp",
+          alt: "Rocket - Screenshot 3",
+          caption: "Rocket space environment and visuals"
+        },
+        {
+          src: "/images/rocket/optimized/Screenshot_4-optimized.webp",
+          alt: "Rocket - Screenshot 4",
+          caption: "Rocket level progression and challenges"
+        },
+        {
+          src: "/images/rocket/optimized/Screenshot_5-optimized.webp",
+          alt: "Rocket - Screenshot 5",
+          caption: "Rocket advanced gameplay features"
+        },
+        {
+          src: "/images/rocket/optimized/Screenshot_6-optimized.webp",
+          alt: "Rocket - Screenshot 6",
+          caption: "Rocket game completion and achievements"
         }
       ]
     },
@@ -151,16 +181,6 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
           src: "/images/other/ZeroLevel.png",
           alt: "ZeroLevel Concept",
           caption: "ZeroLevel - Initial level design and layout concept"
-        }
-      ]
-    },
-    'rocket': {
-      name: 'Rocket',
-      images: [
-        {
-          src: "/images/rocket/rocket.png",
-          alt: "Rocket Game Design",
-          caption: "Rocket - Space-themed game level design and mechanics"
         }
       ]
     }
