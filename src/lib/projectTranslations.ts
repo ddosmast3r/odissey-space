@@ -1,14 +1,15 @@
 import { Project } from './projects';
 import { Language } from '@/contexts/LanguageContext';
 
-type ProjectTranslationKey = 'sherlock' | 'empire' | 'stint' | 'twinTemples' | 'rocket';
+type ProjectTranslationKey = 'sherlock' | 'empire' | 'stint' | 'twinTemples' | 'rocket' | 'picocadCollection';
 
 const projectKeyMap: Record<string, ProjectTranslationKey> = {
   'sherlock-hidden-match-3': 'sherlock',
   'empire-of-vampire': 'empire',
   'stint-rift-apart': 'stint',
   'twin-temples': 'twinTemples',
-  'rocket': 'rocket'
+  'rocket': 'rocket',
+  '3d-models': 'picocadCollection'
 };
 
 export function getProjectTranslationKey(slug: string): ProjectTranslationKey | null {

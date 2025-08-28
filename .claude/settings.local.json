@@ -28,7 +28,8 @@
       "Bash(imagemin:*)",
       "Bash(identify:*)",
       "Bash(ffmpeg:*)",
-      "Bash(sharp resize:*)"
+      "Bash(sharp resize:*)",
+      "Bash(lsof:*)"
     ],
     "deny": [],
     "ask": []
