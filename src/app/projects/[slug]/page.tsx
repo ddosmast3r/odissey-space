@@ -6,6 +6,12 @@ import ImageGallery from "@/components/ImageGallery";
 import PicoCadViewer from "@/components/PicoCadViewer";
 import ProjectPageHeader from "@/components/ProjectPageHeader";
 import RocketContent from "@/components/RocketContent";
+import PicocadContent from "@/components/PicocadContent";
+import EmpireOfVampireWrapper from "@/components/EmpireOfVampireWrapper";
+import SherlockWrapper from "@/components/SherlockWrapper";
+import StintWrapper from "@/components/StintWrapper";
+import TwinTemplesWrapper from "@/components/TwinTemplesWrapper";
+import TriangleBossWrapper from "@/components/TriangleBossWrapper";
 
 type RouteParams = { slug: string };
 
@@ -30,7 +36,7 @@ export default async function ProjectPage({ params }: { params: Promise<RoutePar
         <MDXRemote 
           source={project.content} 
           options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
-          components={{ ImageGallery, PicoCadViewer, RocketContent }}
+          components={{ ImageGallery, PicoCadViewer, RocketContent, PicocadContent, EmpireOfVampireWrapper, SherlockWrapper, StintWrapper, TwinTemplesWrapper, TriangleBossWrapper }}
         />
       </div>
     </article>

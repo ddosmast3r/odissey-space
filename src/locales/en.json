@@ -74,20 +74,277 @@
   "common": {
     "loading": "Loading...",
     "error": "Error",
-    "language": "Language"
+    "language": "Language",
+    "professional": "Professional",
+    "personal": "Personal"
   },
   "projects": {
     "sherlock": {
       "title": "Sherlock: Hidden Match-3 Cases",
-      "description": "Level Designer & Technical Designer for a successful mobile mystery game combining match-3 puzzles with hidden object gameplay"
+      "description": "Level Designer & Technical Designer for a successful mobile mystery game combining match-3 puzzles with hidden object gameplay",
+      "content": {
+        "projectOverview": "Project Overview", 
+        "projectOverviewText": "Mobile mystery game combining Match-3 and hidden object gameplay. Almost 3 years of work, I worked as Level Designer and Technical Designer for 10+ million players worldwide.",
+        "match3Title": "🎮 Level Design (Match-3)",
+        "match3Items": [
+          "Created challenging Match-3 levels with progressive difficulty",
+          "Designed levels with special boosters and power-ups", 
+          "Built level sequences that teach new mechanics",
+          "Balanced levels for specific difficulty targets",
+          "Fine-tuned difficulty through playtesting and data"
+        ],
+        "hiddenObjectTitle": "🔍 Level Design (Hidden Object)",
+        "hiddenObjectItems": [
+          "Designed hidden object scenes based on classic literature",
+          "Created natural yet challenging object hiding spots",
+          "Made scenes that support Sherlock Holmes storyline"
+        ],
+        "technicalTitle": "⚙️ Technical Design", 
+        "technicalItems": [
+          "Developed specs for gameplay mechanics and features",
+          "Created and maintained level design tools",
+          "Built systems for progression and player analytics",
+          "Worked with programmers on complex features"
+        ],
+        "finalText": "**Sherlock** taught me how to create engaging gameplay at commercial scale while keeping high technical standards."
+      }
     },
     "empire": {
       "title": "Empire of Vampire",
-      "description": "Technical Designer working on backend configurations, actor systems, and quest mechanics for a vampire-themed mobile strategy game"
+      "description": "Technical Designer working on backend configurations, actor systems, and quest mechanics for a vampire-themed mobile strategy game",
+      "content": {
+        "projectOverview": "Project Overview",
+        "projectOverviewText": "Mobile vampire strategy game, midcore project. I worked as Technical Designer - set up backend configs, managed Unity actors, and built quest systems.",
+        "questSystemTitle": "⚙️ Quest System Implementation & Configuration",
+        "questSystemItems": [
+          "Developed branching quest narratives with player-choice consequences",
+          "Configured quest logic and objectives using JSON data structures", 
+          "Implemented validation tools for quest design consistency",
+          "Set up spawn points and player routing systems"
+        ],
+        "gameContentTitle": "🎮 Game Content Implementation",
+        "gameContentItems": [
+          "Placed and configured actors/NPCs in Unity scenes",
+          "Set up interactive objects and actor configuration",
+          "Created player routing and spawn point systems", 
+          "Optimized in-game entity placement and performance"
+        ],
+        "dataPipelineTitle": "📊 Data Pipeline Integration",
+        "dataPipelineItems": [
+          "Adapted JSON configurations for backend integration",
+          "Utilized Google Sheets for efficient content iteration",
+          "Implemented data-driven approaches for quest variations",
+          "Troubleshot data-configuration mismatches"
+        ],
+        "technicalFocusTitle": "🎯 Technical Focus",
+        "technicalFocusText": "I worked on connecting game design with code. Set up quests, managed NPCs, and made sure data flowed correctly between Unity and the backend.",
+        "technologiesTitle": "Technologies & Tools",
+        "developmentStackTitle": "🔧 Development Stack",
+        "integrationTestingTitle": "⚡ Integration & Testing",
+        "impactLearningTitle": "Impact & Learning",
+        "technicalGrowthTitle": "📈 Technical Growth",
+        "operationalExcellenceTitle": "🚀 Operational Excellence",
+        "finalText": "**Empire of Vampire** taught me how to work with complex systems and keep everything stable in production.",
+        "technicalGrowthItems": [
+          "Backend Integration: Deep understanding of client-server architecture",
+          "Data Management: Efficient workflows for large-scale configuration management"
+        ],
+        "operationalExcellenceItems": [
+          "Unity Optimization: Performance considerations for mobile platforms", 
+          "Live Service Operations: Real-time content updates and configuration management"
+        ],
+        "integrationTestingItems": [
+          "Backend Integration: RESTful APIs and real-time data synchronization",
+          "Testing Tools: Custom Unity Editor Tools using Odin Inspector plugin for error prevention"
+        ]
+      }
     },
     "stint": {
-      "title": "Stint: Rift Apart",
-      "description": "My first commercial project as Level Designer and Technical Designer, creating 40+ locations and implementing enemy AI logic"
+      "title": "Stint: Rift Apart", 
+      "description": "My first commercial project as Level Designer and Technical Designer, creating 40+ locations and implementing enemy AI logic",
+      "content": {
+        "projectOverview": "Project Overview",
+        "projectOverviewText": "My entry into commercial game development as Level Designer and Technical Designer. During 6 intensive months (March - September 2022), I quickly learned industry tools while contributing to a complete commercial release.",
+        "levelDesignTitle": "🗺️ Level Design",
+        "levelDesignItems": [
+          "Created 40+ game locations using Tiled map editor",
+          "Developed level layouts with strategic gameplay flow",
+          "Crafted environments balancing exploration and combat",
+          "Refined designs based on playtesting feedback"
+        ],
+        "technicalTitle": "⚙️ Technical Design", 
+        "technicalItems": [
+          "Successfully imported all Tiled maps into Unity",
+          "Systematic placement of game objects throughout levels",
+          "Designed enemy behavior patterns and spawning systems",
+          "Resolved integration challenges between Tiled and Unity"
+        ],
+        "toolsTitle": "🛠️ Tool Proficiency",
+        "toolsItems": [
+          "Mastered tile-based level design workflow",
+          "Learned scene management and prefab systems",
+          "Collaborated using Git for asset management", 
+          "Maintained design docs and technical specs"
+        ],
+        "finalText": "**Stint: Rift Apart** was the beginning of my professional journey, demonstrating my commitment to quality design and technical excellence in commercial game development.",
+        "projectImpactTitle": "Project Impact",
+        "professionalMilestonesTitle": "🏆 Professional Milestones",
+        "professionalMilestonesItems": [
+          "**Commercial Experience:** First published game credit as Level Designer",
+          "**Technical Foundation:** Solid understanding of Unity-based development workflow",
+          "**Design Methodology:** Structured approach to level design and player experience"
+        ],
+        "careerFoundationTitle": "🌟 Career Foundation",
+        "careerFoundationItems": [
+          "**Professional Network:** Connections within the game development industry",
+          "**Portfolio Foundation:** Demonstrated ability to deliver commercial-quality content"
+        ],
+        "technologiesTitle": "Technologies & Tools",
+        "coreToolsTitle": "🛠️ Core Tools",
+        "coreToolsItems": [
+          "**Level Design:** Tiled Map Editor for tile-based level creation",
+          "**Game Engine:** Unity 3D for scene implementation and game logic",
+          "**Version Control:** Git for collaborative development workflow"
+        ],
+        "workflowProcessTitle": "⚡ Workflow & Process",
+        "workflowProcessItems": [
+          "**Documentation:** Design documents and technical specifications",
+          "**Testing:** Playtesting protocols and feedback integration"
+        ],
+        "careerDevelopmentTitle": "Career Development",
+        "skillsEstablishedTitle": "📈 Skills Established",
+        "skillsEstablishedItems": [
+          "**Quality Design:** Proving my ability to deliver commercial-quality level design",
+          "**Technical Proficiency:** Building technical skills in industry-standard tools"
+        ],
+        "professionalGrowthTitle": "🚀 Professional Growth",
+        "professionalGrowthItems": [
+          "**Workflow Development:** Developing professional workflow and collaboration practices",
+          "**Future Foundation:** Creating a foundation for future projects and opportunities"
+        ],
+        "conclusionText": "**Stint: Rift Apart** represents the beginning of my professional journey as a game developer, demonstrating my commitment to quality design and technical excellence in commercial game development."
+      }
+    },
+    "twinTemples": {
+      "title": "Twin Temples",
+      "description": "Greybox Level Design for Action-Adventure gameplay in Unreal Engine 5, featuring twin temple structures with vertical exploration and strategic combat positioning",
+      "content": {
+        "aboutProject": "About the Project",
+        "aboutText1": "This is a Level Design for an Action-Adventure game. It is intended to serve as the final level of the first chapter while incorporating tutorial elements including parkour, environmental interaction, and stealth mechanics.",
+        "importantNote": "Important note:",
+        "noteText": "This level is not yet playable - full climbing mechanics, combat encounters, wall climbing systems and other gameplay features are still in development.",
+        "aboutText2": "The demonstration video showcasing the level layout was created using Unreal Engine 5's specialized editor with virtual camera functionality. It provides a clear view of object placement, scene sequences, and overall narrative logic.",
+        "levelOverviewTitle": "Level Overview - Virtual Camera Walkthrough",
+        "levelOverviewDesc": "This demonstration showcases the level layout using Unreal Engine 5's virtual camera system. It provides a clear view of object placement, scene sequences, and overall narrative flow of the Twin Temples level.",
+        "openOnYoutube": "Open on YouTube"
+      }
+    },
+    "triangleBoss": {
+      "title": "The Triangle Boss",
+      "description": "Boss fight design featuring triangular geometric mechanics and strategic combat patterns",
+      "content": {
+        "workInProgress": "Work in Progress",
+        "wipText": "This project is currently in active development. Game mechanics, additional concept art, and interactive prototypes will be added as development progresses.",
+        "bossDesignTitle": "The Triangle Boss Design",
+        "bossDesignDesc": "A boss fight concept featuring geometric triangular mechanics, strategic combat patterns, and dynamic gameplay elements.",
+        "levelDesignConcept": "Level Design Concept",
+        "conceptDesc": "Initial concept and mechanics layout for The Triangle Boss encounter",
+        "conceptCaption": "Level design concept and boss mechanics layout",
+        "projectOverview": "Project Overview",
+        "projectOverviewText": "The Triangle Boss is a game design concept focusing on geometric-based boss mechanics. The design explores triangular movement patterns, strategic positioning, and dynamic combat phases that challenge players to think spatially and react to evolving geometric threats. Detailed mechanics and visual concepts coming soon!"
+      }
+    },
+    "picocadCollection": {
+      "title": "PicoCad Collection",
+      "description": "Personal collection of 3D models created in picoCAD, featuring low-poly characters, environments, and various pixel-art objects showcased through animated previews",
+      "content": {
+        "galleryTitle": "PicoCad 3D Models",
+        "galleryDesc": "Gallery of 3D models created in picoCAD, showcased through animated GIF previews. Featuring low-poly characters, environments, and pixel-art objects in motion.",
+        "modelsGalleryTitle": "3D Models Gallery", 
+        "modelsGalleryDesc": "Animated previews of picoCAD models showing different angles and details",
+        "projectOverview": "Project Overview",
+        "projectOverviewText": "A personal collection of 3D models created in picoCAD, showcasing low-poly modeling techniques and pixel-art aesthetics. This ongoing project explores character design, environment creation, and various artistic experiments in the distinctive picoCAD style.",
+        "characterModelingTitle": "🎭 Character Modeling",
+        "characterModelingItems": [
+          "Low-poly character designs in picoCAD style",
+          "Pixel-art texturing and aesthetic choices", 
+          "Simple character animations and poses",
+          "Retro-inspired design concepts"
+        ],
+        "environmentArtTitle": "🏘️ Environment Art",
+        "environmentArtItems": [
+          "Simple architectural structures and buildings",
+          "Low-poly environmental objects and props",
+          "Minimalist scene composition",
+          "Pixel-perfect geometric designs"
+        ],
+        "technicalSkillsTitle": "⚙️ Technical Skills",
+        "technicalSkillsItems": [
+          "picoCAD modeling workflow and techniques",
+          "Low-poly optimization and polygon efficiency",
+          "Pixel-art texture creation and application",
+          "Animation and rotation previews"
+        ],
+        "creativeProcessTitle": "🎯 Creative Process",
+        "creativeProcessText": "My picoCAD modeling approach emphasizes simplicity and charm through low-poly aesthetics. Each model explores the unique constraints and creative possibilities of the picoCAD platform, focusing on clean geometry, pixel-perfect textures, and expressive character through minimal polygons.",
+        "toolsTechniquesTitle": "Tools & Techniques",
+        "primaryToolsTitle": "🛠️ Primary Tools",
+        "primaryToolsItems": [
+          "**picoCAD:** Main 3D modeling tool for low-poly creation",
+          "**GIF Creation:** Animation tools for model previews",
+          "**Pixel Art Tools:** Texture creation and color palette work"
+        ],
+        "specializationsTitle": "⚡ Specializations",
+        "specializationsItems": [
+          "**Pixel Art 3D:** Combining 2D pixel aesthetics with 3D form",
+          "**Low-Poly Design:** Maximum expression through minimal geometry",
+          "**Animated Previews:** GIF animations showcasing model details"
+        ],
+        "learningDevelopmentTitle": "Learning & Development",
+        "skillsDevelopedTitle": "📈 Skills Developed",
+        "skillsDevelopedItems": [
+          "**3D Fundamentals:** Understanding of mesh topology, edge flow, and polygon optimization",
+          "**Artistic Eye:** Color theory, composition, and visual storytelling in 3D space",
+          "**Technical Workflow:** Efficient modeling pipelines and asset organization"
+        ],
+        "futureGoalsTitle": "🚀 Future Goals", 
+        "futureGoalsItems": [
+          "**Animation:** Character animation and motion graphics",
+          "**Sculpting:** Organic modeling and detail work using Blender's sculpting tools",
+          "**Real-time Assets:** Game-ready models optimized for Unity and Unreal Engine"
+        ],
+        "conclusionText": "This **PicoCad Collection** represents my exploration of low-poly 3D modeling, combining the charm of pixel art with three-dimensional form to create a unique aesthetic that celebrates simplicity and creativity.",
+        "models": {
+          "appleII": {
+            "title": "Apple II Computer",
+            "desc": "Retro computer with animated screen"
+          },
+          "atari": {
+            "title": "Atari Console", 
+            "desc": "Classic gaming console"
+          },
+          "brickGame": {
+            "title": "Brick Game 9999 in 1",
+            "desc": "Classic handheld gaming device"
+          },
+          "hrushevka": {
+            "title": "Hrushchyovka",
+            "desc": "Soviet-era apartment building"
+          },
+          "laserTower": {
+            "title": "Laser Tower",
+            "desc": "Futuristic defense structure"
+          },
+          "playdate": {
+            "title": "Playdate Console",
+            "desc": "Modern indie gaming device"
+          },
+          "ricky": {
+            "title": "Ricky the Dog",
+            "desc": "Animated character model"
+          }
+        }
+      }
     },
     "rocket": {
       "title": "Rocket",
