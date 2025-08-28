@@ -20,7 +20,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           <div className="flex-shrink-0 w-full sm:w-48 md:w-32 lg:w-36">
             <div className="relative aspect-square rounded-lg overflow-hidden">
               <Image
-                src={project.icon || translatedProject.cover}
+                src={project.icon || translatedProject.cover || '/images/default-project.png'}
                 alt={translatedProject.title}
                 fill
                 className={`object-cover ${

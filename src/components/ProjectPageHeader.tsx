@@ -22,7 +22,7 @@ export default function ProjectPageHeader({ project }: ProjectPageHeaderProps) {
             ? "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300" 
             : "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300"
         }`}>
-          {project.projectType === "professional" ? "Professional" : "Personal"}
+          {project.projectType === "professional" ? t("common.professional") : t("common.personal")}
         </span>
         {project.workPeriod && (
           <span className="text-sm bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full">
