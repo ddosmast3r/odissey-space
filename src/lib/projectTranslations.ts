@@ -1,5 +1,4 @@
 import { Project } from './projects';
-import { Language } from '@/contexts/LanguageContext';
 
 type ProjectTranslationKey = 'sherlock' | 'empire' | 'stint' | 'twinTemples' | 'rocket' | 'picocadCollection';
 

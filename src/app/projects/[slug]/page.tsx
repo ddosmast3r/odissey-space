@@ -3,7 +3,6 @@ import { getProjectBySlug } from "@/lib/projects";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import ImageGallery from "@/components/ImageGallery";
-import PicoCadViewer from "@/components/PicoCadViewer";
 import ProjectPageHeader from "@/components/ProjectPageHeader";
 import RocketContent from "@/components/RocketContent";
 import PicocadContent from "@/components/PicocadContent";
@@ -36,7 +35,7 @@ export default async function ProjectPage({ params }: { params: Promise<RoutePar
         <MDXRemote 
           source={project.content} 
           options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
-          components={{ ImageGallery, PicoCadViewer, RocketContent, PicocadContent, EmpireOfVampireWrapper, SherlockWrapper, StintWrapper, TwinTemplesWrapper, TriangleBossWrapper }}
+          components={{ ImageGallery, RocketContent, PicocadContent, EmpireOfVampireWrapper, SherlockWrapper, StintWrapper, TwinTemplesWrapper, TriangleBossWrapper }}
         />
       </div>
     </article>

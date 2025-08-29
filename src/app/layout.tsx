@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Inter, Roboto_Mono, Press_Start_2P, Poppins } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "../contexts/ThemeContext";
 import { LanguageProvider } from "../contexts/LanguageContext";
 import SettingsMenu from "../components/SettingsMenu";
 import Navigation from "../components/Navigation";
+import LanguageToggleButton from "../components/LanguageToggleButton";
+import ThemeToggleButton from "../components/ThemeToggleButton";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -82,10 +83,13 @@ export default function RootLayout({
         />
         <ThemeProvider>
           <LanguageProvider>
-            <header className="bg-black border-b border-green-400/40 z-50">
-              <div className="max-w-4xl mx-auto p-4 flex justify-between items-center">
+            <header className="bg-black border-b border-green-400/40 z-50 w-screen">
+              <div className="flex justify-between items-center px-2 py-2 sm:max-w-4xl sm:mx-auto sm:p-4">
                 <Navigation />
-                <SettingsMenu />
+                <div className="flex gap-2 sm:gap-3 items-center">
+                  <ThemeToggleButton />
+                  <LanguageToggleButton />
+                </div>
               </div>
             </header>
             <main>{children}</main>

@@ -201,7 +201,7 @@ export default function Pico8Player({
     return Math.sqrt(x * x + y * y);
   };
 
-  const normalizeJoystickPosition = (x: number, y: number, maxDistance: number) => {
+  const normalizeJoystickPosition = useCallback((x: number, y: number, maxDistance: number) => {
     const distance = getJoystickDistance(x, y);
     if (distance <= maxDistance) {
       return { x, y };
@@ -211,7 +211,7 @@ export default function Pico8Player({
       x: Math.cos(angle) * maxDistance,
       y: Math.sin(angle) * maxDistance
     };
-  };
+  }, []);
 
   const updateDirectionalInput = useCallback((x: number, y: number) => {
     const threshold = 0.3;
@@ -252,7 +252,7 @@ export default function Pico8Player({
           window.PicoRelease(2, 0); // Release Up
           window.PicoRelease(3, 0); // Release Down
         }
-      } catch (err) {
+      } catch {
         // Ignore errors
       }
     }
@@ -273,7 +273,7 @@ export default function Pico8Player({
     
     setJoystickPos(normalized);
     updateDirectionalInput(normalized.x, normalized.y);
-  }, [isDragging, updateDirectionalInput]);
+  }, [isDragging, updateDirectionalInput, normalizeJoystickPosition]);
 
   const handleJoystickStart = useCallback((clientX: number, clientY: number) => {
     setIsDragging(true);
@@ -289,7 +289,7 @@ export default function Pico8Player({
       [0, 1, 2, 3].forEach(btn => {
         try {
           window.PicoRelease(btn, 0);
-        } catch (err) {
+        } catch {
           // Ignore errors
         }
       });

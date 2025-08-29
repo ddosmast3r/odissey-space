@@ -1,10 +1,64 @@
 'use client';
 
+import Image from 'next/image';
 import { useLanguage } from '@/contexts/LanguageContext';
 import CareerTimeline from './CareerTimeline';
+import { useState } from 'react';
 
 export default function AboutPage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const [emailCopied, setEmailCopied] = useState(false);
+
+  const handleEmailClick = async (e: React.MouseEvent) => {
+    e.preventDefault();
+    const email = 'ddosmaster@yahoo.com';
+    
+    try {
+      // Copy email to clipboard
+      await navigator.clipboard.writeText(email);
+      setEmailCopied(true);
+      
+      // Hide notification after 3 seconds
+      setTimeout(() => setEmailCopied(false), 3000);
+    } catch (error) {
+      console.log('Could not copy to clipboard:', error);
+    }
+    
+    // Try multiple methods to open email client
+    const subject = encodeURIComponent('Contact from Portfolio');
+    const body = encodeURIComponent('Hi, I found your portfolio and would like to get in touch.');
+    const mailtoURL = `mailto:${email}?subject=${subject}&body=${body}`;
+    
+    // Method 1: Direct window.location
+    try {
+      window.location.href = mailtoURL;
+    } catch (error1) {
+      console.log('Method 1 failed:', error1);
+      
+      // Method 2: window.open
+      try {
+        const mailWindow = window.open(mailtoURL, '_self');
+        if (!mailWindow) {
+          throw new Error('Popup blocked');
+        }
+      } catch (error2) {
+        console.log('Method 2 failed:', error2);
+        
+        // Method 3: Create and click invisible link
+        try {
+          const link = document.createElement('a');
+          link.href = mailtoURL;
+          link.style.display = 'none';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+        } catch (error3) {
+          console.log('All methods failed. Email copied to clipboard:', email);
+          alert(`Email client could not be opened. Email address copied to clipboard: ${email}`);
+        }
+      }
+    }
+  };
 
   return (
     <div className="max-w-4xl mx-auto py-16 px-4">
@@ -67,9 +121,11 @@ export default function AboutPage() {
               className="group flex items-center justify-center gap-1 px-2 py-2 bg-gradient-to-r from-red-500 to-red-600 text-white rounded-lg font-medium text-xs shadow-lg hover:shadow-xl transform transition-all duration-300 hover:scale-105 hover:from-red-600 hover:to-red-700 relative overflow-hidden"
             >
               <div className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <img 
+              <Image 
                 src="https://static.itch.io/images/itchio-textless-black.svg" 
                 alt="itch.io" 
+                width={16}
+                height={16}
                 className="w-4 h-4 relative z-10 brightness-0 invert"
               />
               <span className="relative z-10 hidden sm:inline">itch.io</span>
@@ -86,9 +142,11 @@ export default function AboutPage() {
           <div className="flex justify-center mb-8">
             <div className="w-80">
               <div className="relative mb-8">
-                <img 
+                <Image 
                   src="/images/me/0B0B74CA-AC27-43E7-B5A8-FAD343D9A46F_1_105_c.jpeg" 
                   alt="Profile photo" 
+                  width={400}
+                  height={300}
                   className="w-full rounded-lg shadow-xl border-2 border-green-500"
                 />
               </div>
@@ -97,9 +155,11 @@ export default function AboutPage() {
               <div className="frosted-glass p-6 rounded-lg">
                 <h3 className="font-semibold mb-4">{t('about.educationTitle')}</h3>
                 <div className="flex items-center gap-3 text-sm opacity-80">
-                  <img 
+                  <Image 
                     src="https://src.guap.ru/logos/guap/guap-sign.png" 
                     alt="GUAP Logo" 
+                    width={32}
+                    height={32}
                     className="w-8 h-8 object-contain"
                   />
                   <div>
@@ -124,9 +184,11 @@ export default function AboutPage() {
         <div className="flex justify-center mb-4">
           <div className="w-64">
             <div className="relative mb-4">
-              <img 
+              <Image 
                 src="/images/me/0B0B74CA-AC27-43E7-B5A8-FAD343D9A46F_1_105_c.jpeg" 
                 alt="Profile photo" 
+                width={300}
+                height={400}
                 className="w-full rounded-lg shadow-xl border-2 border-green-500 transform transition-transform duration-300 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
@@ -136,9 +198,11 @@ export default function AboutPage() {
             <div className="frosted-glass p-4 rounded-lg">
               <h3 className="font-semibold mb-3 text-sm">{t('about.educationTitle')}</h3>
               <div className="flex items-center gap-3 text-xs opacity-80">
-                <img 
+                <Image 
                   src="https://src.guap.ru/logos/guap/guap-sign.png" 
                   alt="GUAP Logo" 
+                  width={24}
+                  height={24}
                   className="w-6 h-6 object-contain"
                 />
                 <div>
@@ -199,9 +263,11 @@ export default function AboutPage() {
             className="group flex items-center justify-center gap-1 px-2 py-2 bg-gradient-to-r from-red-500 to-red-600 text-white rounded-lg font-medium text-xs shadow-lg hover:shadow-xl transform transition-all duration-300 hover:scale-105 hover:from-red-600 hover:to-red-700 relative overflow-hidden"
           >
             <div className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-            <img 
+            <Image 
               src="https://static.itch.io/images/itchio-textless-black.svg" 
               alt="itch.io" 
+              width={16}
+              height={16}
               className="w-4 h-4 relative z-10 brightness-0 invert"
             />
             <span className="relative z-10 hidden sm:inline">itch.io</span>
@@ -218,12 +284,15 @@ export default function AboutPage() {
       {/* Background Section - Full Width */}
       <div className="frosted-glass rounded-lg p-8 mb-16">
         <h2 className="text-2xl font-bold mb-6">{t('about.background')}</h2>
-        <div className="max-w-4xl mx-auto space-y-4 text-lg opacity-90">
-          <p>
+        <div className="max-w-4xl mx-auto text-lg opacity-90">
+          <p className="mb-6">
             {t('about.backgroundText1').split('**').map((text, index) => 
               index % 2 === 1 ? <strong key={index} className="font-semibold text-blue-600 dark:text-blue-400">{text}</strong> : text
             )}
           </p>
+          <div className="flex items-center justify-center my-8">
+            <div className="h-px bg-gradient-to-r from-transparent via-green-400/50 to-transparent w-full max-w-md"></div>
+          </div>
           <p>
             {t('about.backgroundText2').split('**').map((text, index) => 
               index % 2 === 1 ? <strong key={index} className="font-semibold text-blue-600 dark:text-blue-400">{text}</strong> : text
@@ -240,10 +309,17 @@ export default function AboutPage() {
           )}
         </p>
         <div className="flex justify-center gap-4 flex-wrap">
-          <a href="mailto:contact@odissey.space" className="px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors">
-            {t('about.getInTouch')}
-          </a>
-          <a href="/cv/CV_RU.pdf" download="CV_RU.pdf" className="px-6 py-3 border border-green-600 text-green-600 rounded-lg hover:bg-green-50 dark:hover:bg-green-900/20 transition-colors">
+          <div className="relative">
+            <button onClick={handleEmailClick} className="px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors cursor-pointer">
+              {t('about.getInTouch')}
+            </button>
+            {emailCopied && (
+              <div className="absolute -top-12 left-1/2 transform -translate-x-1/2 bg-black text-white px-3 py-1 rounded text-sm whitespace-nowrap z-10">
+                Email скопирован! 📋
+              </div>
+            )}
+          </div>
+          <a href={`/resume/CV-${language.toUpperCase()}.pdf`} download={`CV-${language.toUpperCase()}.pdf`} className="px-6 py-3 border border-green-600 text-green-600 rounded-lg hover:bg-green-50 dark:hover:bg-green-900/20 transition-colors">
             {t('about.downloadResume')}
           </a>
         </div>

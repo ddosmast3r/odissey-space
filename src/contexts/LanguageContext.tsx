@@ -6,7 +6,7 @@ import ruTranslations from '@/locales/ru.json';
 
 export type Language = 'en' | 'ru';
 
-type TranslationValue = string | { [key: string]: TranslationValue };
+type TranslationValue = string | string[] | { [key: string]: TranslationValue };
 type Translations = { [key: string]: TranslationValue };
 
 const translations: Record<Language, Translations> = {
@@ -60,11 +60,11 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   const t = (key: string): string => {
     const keys = key.split('.');
-    let translation: any = translations[language];
+    let translation: unknown = translations[language];
     
     for (const k of keys) {
       if (translation && typeof translation === 'object' && k in translation) {
-        translation = translation[k];
+        translation = (translation as Record<string, unknown>)[k];
       } else {
         console.warn(`Translation missing for key: ${key}`);
         return key;

@@ -18,7 +18,9 @@
     "aboutMe": "Обо мне",
     "aboutMeDesc": "Моя история и экспертиза",
     "featuredProjects": "Избранные проекты",
-    "picoGame": "Моя игра на PICO-8"
+    "picoGame": "Моя игра на PICO-8",
+    "workInProgress": "В разработке",
+    "playGameMeanwhile": "А пока можно поиграть в Celeste"
   },
   "projectsPage": {
     "title": "Мои проекты",
@@ -49,8 +51,8 @@
     "title": "Обо мне",
     "description": "Game Developer и Level Designer с 3+ годами коммерческого опыта в создании игровых механик и дизайне уровней.",
     "background": "Обо мне",
-    "backgroundText1": "Game Developer, специализирующийся на Level Design и Technical Design. Сосредоточен на создании игрового опыта, который одновременно является вызовом и увлекательным для игроков.",
-    "backgroundText2": "Работаю над коммерческими проектами, изучая при этом личные эксперименты в Game Mechanics и Level Architecture. Сочетаю творческое видение с техническим решением задач для создания качественного игрового опыта.",
+    "backgroundText1": "**Game Developer**, специализирующийся на **Level Design** и **Technical Design**. Сосредоточен на создании игрового опыта, который одновременно является вызовом и увлекательным для игроков.",
+    "backgroundText2": "Работаю над **коммерческими проектами**, изучая при этом личные эксперименты в **Game Mechanics** и **Level Architecture**. Сочетаю **творческое видение** с **техническим решением задач** для создания качественного игрового опыта.",
     "skillsTitle": "Навыки и экспертиза",
     "gameDevTitle": "Game Development",
     "technicalTitle": "Технические скиллы",

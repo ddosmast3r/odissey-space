@@ -6,7 +6,7 @@ import { Project } from "@/lib/projects";
 import { useLanguage } from '@/contexts/LanguageContext';
 import { getTranslatedProject } from '@/lib/projectTranslations';
 
-export default function ProjectCard({ project }: { project: Project }) {
+export default function ProjectCard({ project, priority = false }: { project: Project; priority?: boolean }) {
   const { t } = useLanguage();
   const translatedProject = getTranslatedProject(project, t);
 
@@ -30,6 +30,7 @@ export default function ProjectCard({ project }: { project: Project }) {
                 }`}
                 sizes="(max-width: 640px) 100vw, (max-width: 768px) 192px, (max-width: 1024px) 128px, 144px"
                 unoptimized={project.icon?.endsWith('.gif')}
+                priority={priority}
               />
             </div>
           </div>
@@ -42,29 +43,29 @@ export default function ProjectCard({ project }: { project: Project }) {
         )}
         
         <div className="flex-1 min-w-0">
-          <div className="text-lg md:text-xl font-semibold mb-2 group-hover:text-green-500 transition-colors font-poppins">
+          <div className="text-lg md:text-xl font-semibold mb-2 group-hover:text-green-500 transition-colors font-poppins text-gray-900 dark:text-gray-100">
             {translatedProject.title}
           </div>
           
           <div className="flex items-center gap-3 mb-3">
             <span className={`px-3 py-1 rounded-full text-xs font-medium ${
               project.projectType === "professional" 
-                ? "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300" 
-                : "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300"
+                ? "bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300" 
+                : "bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300"
             }`}>
               {project.projectType === "professional" ? t('projectsPage.professional') : t('projectsPage.personal')}
             </span>
             {project.workPeriod ? (
-              <span className="text-sm opacity-70 font-medium">{project.workPeriod}</span>
+              <span className="text-sm opacity-70 font-medium text-gray-600 dark:text-gray-400">{project.workPeriod}</span>
             ) : project.year && (
-              <span className="text-sm opacity-70 font-medium">{project.year}</span>
+              <span className="text-sm opacity-70 font-medium text-gray-600 dark:text-gray-400">{project.year}</span>
             )}
           </div>
           
           {project.disciplines?.length ? (
             <div className="flex flex-wrap gap-2 mb-3">
               {project.disciplines.map((discipline, index) => (
-                <span key={index} className="text-xs bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded opacity-80">
+                <span key={index} className="text-xs bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 px-2 py-1 rounded opacity-80">
                   {discipline}
                 </span>
               ))}
@@ -72,7 +73,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           ) : null}
           
           {translatedProject.description && (
-            <p className="text-sm opacity-80 line-clamp-2">{translatedProject.description}</p>
+            <p className="text-sm opacity-80 line-clamp-2 text-gray-700 dark:text-gray-300">{translatedProject.description}</p>
           )}
         </div>
       </div>

@@ -3,10 +3,10 @@
 import Link from "next/link";
 import { usePathname } from 'next/navigation';
 import { useLanguage } from '@/contexts/LanguageContext';
-import { useRef, useEffect, useState } from 'react';
+import { useRef, useEffect, useState, useCallback } from 'react';
 
 export default function Navigation() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const pathname = usePathname();
   const [indicatorStyle, setIndicatorStyle] = useState({ left: 0, width: 0, opacity: 0 });
   const [mobileIndicatorStyle, setMobileIndicatorStyle] = useState({ left: 0, width: 0, opacity: 0 });
@@ -28,7 +28,7 @@ export default function Navigation() {
     return false;
   };
 
-  const updateIndicator = () => {
+  const updateIndicator = useCallback(() => {
     if (!navRef.current) return;
     
     const activeIndex = navItems.findIndex(item => isActive(item.href));
@@ -51,9 +51,9 @@ export default function Navigation() {
         opacity: 1
       });
     }
-  };
+  }, [pathname]);
 
-  const updateMobileIndicator = () => {
+  const updateMobileIndicator = useCallback(() => {
     if (!mobileNavRef.current) return;
     
     const activeIndex = navItems.findIndex(item => isActive(item.href));
@@ -76,7 +76,7 @@ export default function Navigation() {
         opacity: 1
       });
     }
-  };
+  }, [pathname]);
 
   useEffect(() => {
     updateIndicator();
@@ -86,6 +86,12 @@ export default function Navigation() {
       updateIndicator();
       updateMobileIndicator();
     }, 100);
+    
+    // Дополнительная задержка для смены языка
+    const languageTimer = setTimeout(() => {
+      updateIndicator();
+      updateMobileIndicator();
+    }, 200);
     
     // Обработчик изменения размеров окна
     const handleResize = () => {
@@ -97,9 +103,10 @@ export default function Navigation() {
     
     return () => {
       clearTimeout(timer);
+      clearTimeout(languageTimer);
       window.removeEventListener('resize', handleResize);
     };
-  }, [pathname, t]);
+  }, [pathname, language, updateIndicator, updateMobileIndicator]);
 
   const NavLink = ({ href, children, className = "" }: { href: string; children: React.ReactNode; className?: string }) => (
     <Link 
@@ -138,12 +145,12 @@ export default function Navigation() {
       {/* Mobile Navigation */}
       <nav 
         ref={mobileNavRef}
-        className="md:hidden flex gap-2 sm:gap-3 text-base sm:text-lg font-medium font-inter relative"
+        className="md:hidden flex gap-1 sm:gap-3 text-sm sm:text-lg font-medium font-inter relative"
         suppressHydrationWarning
       >
-        {navItems.map((item, index) => (
+        {navItems.map((item) => (
           <div key={item.href} className="relative flex-1">
-            <NavLink href={item.href} className="text-base sm:text-lg block text-center px-2 pt-3 pb-1">
+            <NavLink href={item.href} className="text-sm sm:text-lg block text-center px-1 sm:px-2 pt-2 sm:pt-3 pb-1">
               {item.shortLabel}
             </NavLink>
           </div>
