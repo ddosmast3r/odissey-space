@@ -7,7 +7,7 @@ interface ProjectDescriptionProps {
 }
 
 export default function ProjectDescription({ projectSlug }: ProjectDescriptionProps) {
-  const { t, language } = useLanguage();
+  const { language } = useLanguage();
 
   const getTitle = () => {
     switch (projectSlug) {
@@ -33,7 +33,7 @@ export default function ProjectDescription({ projectSlug }: ProjectDescriptionPr
                 </p>
               </div>
               <p>
-                The demonstration video showcasing the level layout was created using Unreal Engine 5's specialized editor with virtual camera functionality. It provides a clear view of object placement, scene sequences, and overall narrative logic.
+                The demonstration video showcasing the level layout was created using Unreal Engine 5&apos;s specialized editor with virtual camera functionality. It provides a clear view of object placement, scene sequences, and overall narrative logic.
               </p>
             </>
           );

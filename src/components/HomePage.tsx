@@ -16,9 +16,9 @@ export default function HomePage({ featured }: HomePageProps) {
   const { t } = useLanguage();
 
   return (
-    <div className="max-w-4xl mx-auto py-8 md:py-16 px-4">
-      <div className="text-center mb-8 md:mb-12">
-        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 font-pixel relative">
+    <div className="max-w-4xl mx-auto py-6 sm:py-8 md:py-16 px-2 sm:px-4">
+      <div className="text-center mb-6 sm:mb-8 md:mb-12">
+        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 font-pixel relative">
           <span className="relative z-10 bg-gradient-to-r from-green-400 to-green-300 bg-clip-text text-transparent matrix-text-glow">
             {t('home.title')}
           </span>
@@ -88,7 +88,7 @@ export default function HomePage({ featured }: HomePageProps) {
                     {/* Type and Company - fixed height */}
                     <div className="text-sm opacity-70 mb-2 min-h-[24px]">
                       <div className="flex flex-wrap items-center gap-2 justify-center sm:justify-start">
-                        <span className={`px-2 py-1 rounded text-xs ${p.projectType === "professional" ? "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300" : "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300"}`}>
+                        <span className={`px-2 py-1 rounded text-xs ${p.projectType === "professional" ? "bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300" : "bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300"}`}>
                           {p.projectType === "professional" ? t('projectsPage.professional') : t('projectsPage.personal')}
                         </span>
                         {p.company && <span className="font-medium">{p.company}</span>}
@@ -114,6 +114,12 @@ export default function HomePage({ featured }: HomePageProps) {
       </section>
 
       <section className="mt-12 md:mt-16">
+        <div className="text-center mb-4">
+          <span className="inline-block px-4 py-2 text-xs font-medium bg-yellow-100 text-yellow-800 dark:bg-yellow-900/30 dark:text-yellow-300 rounded-lg border border-yellow-200 dark:border-yellow-700">
+            <div>⚠️ {t('home.workInProgress')}</div>
+            <div className="mt-1">{t('home.playGameMeanwhile')}</div>
+          </span>
+        </div>
         <h2 className="text-2xl md:text-3xl font-bold text-center mb-6 md:mb-8 font-poppins">{t('home.picoGame')}</h2>
         <div className="flex justify-center px-4">
           <div className="w-full max-w-lg mx-auto">

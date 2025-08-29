@@ -1,6 +1,6 @@
 'use client';
 
-import { useLanguage, Language } from '@/contexts/LanguageContext';
+import { useLanguage } from '@/contexts/LanguageContext';
 import { useLanguageToggle } from '@/hooks/useLanguageToggle';
 
 export default function LanguageSwitcher() {

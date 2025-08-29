@@ -10,7 +10,7 @@ export default function EmpireOfVampireContent() {
   const getLocalizedArray = (key: string): string[] => {
     const translations = language === 'ru' ? ruTranslations : enTranslations;
     const keys = key.split('.');
-    let result: any = translations;
+    let result: unknown = translations;
     
     for (const k of keys) {
       if (result && typeof result === 'object' && k in result) {

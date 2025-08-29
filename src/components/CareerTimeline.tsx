@@ -88,8 +88,8 @@ export default function CareerTimeline() {
                   
                   {item.company && (
                     <div className={`text-xs font-medium mb-1 break-words ${
-                      item.color === 'blue' ? 'text-blue-700 dark:text-blue-300' :
-                      item.color === 'green' ? 'text-green-700 dark:text-green-300' :
+                      item.color === 'blue' ? 'text-blue-800 dark:text-blue-300' :
+                      item.color === 'green' ? 'text-green-800 dark:text-green-300' :
                       item.color === 'purple' ? 'text-purple-700 dark:text-purple-300' :
                       'text-red-700 dark:text-red-300'
                     }`}>
@@ -105,7 +105,7 @@ export default function CareerTimeline() {
                   <div className="mt-2">
                     <span className={`inline-block px-2 py-1 text-xs rounded-full ${
                       item.type === 'education' 
-                        ? 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300' 
+                        ? 'bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300' 
                         : 'bg-gray-100 text-gray-700 dark:bg-gray-700 dark:text-gray-300'
                     }`}>
                       {item.type === 'education' ? '🎓 Study' : '💼 Work'}
@@ -159,8 +159,8 @@ export default function CareerTimeline() {
                   
                   {item.company && (
                     <div className={`text-xs font-medium mb-1 break-words ${
-                      item.color === 'blue' ? 'text-blue-700 dark:text-blue-300' :
-                      item.color === 'green' ? 'text-green-700 dark:text-green-300' :
+                      item.color === 'blue' ? 'text-blue-800 dark:text-blue-300' :
+                      item.color === 'green' ? 'text-green-800 dark:text-green-300' :
                       item.color === 'purple' ? 'text-purple-700 dark:text-purple-300' :
                       'text-red-700 dark:text-red-300'
                     }`}>
@@ -174,7 +174,7 @@ export default function CareerTimeline() {
                   
                   <span className={`inline-block px-2 py-1 text-xs rounded-full ${
                     item.type === 'education' 
-                      ? 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300' 
+                      ? 'bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300' 
                       : 'bg-gray-100 text-gray-700 dark:bg-gray-700 dark:text-gray-300'
                   }`}>
                     {item.type === 'education' ? '🎓 Study' : '💼 Work'}

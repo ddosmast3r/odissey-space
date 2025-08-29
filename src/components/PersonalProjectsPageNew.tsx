@@ -197,8 +197,8 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
   return (
     <div className="max-w-4xl mx-auto py-16 px-4">
       <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold mb-4">{t('personalPage.title')}</h1>
-        <p className="text-lg opacity-70 max-w-2xl mx-auto">
+        <h1 className="text-4xl font-bold mb-4 text-gray-900 dark:text-gray-100">{t('personalPage.title')}</h1>
+        <p className="text-lg opacity-70 max-w-2xl mx-auto text-gray-800 dark:text-gray-200">
           {t('personalPage.description')}
         </p>
       </div>
@@ -240,7 +240,7 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
 
         {/* Current Selection Display */}
         <div className="mb-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 rounded-full text-sm">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-blue-50 dark:bg-blue-900/20 text-blue-800 dark:text-blue-300 rounded-full text-sm">
             <span className="font-medium">
               {selectedProject === 'all' 
                 ? 'Showing All Projects' 
@@ -329,9 +329,9 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
             >
               <div className="text-center">
                 <div className="text-5xl mb-4">📄</div>
-                <h3 className="font-semibold text-lg mb-2 text-blue-700 dark:text-blue-300">Random Party</h3>
+                <h3 className="font-semibold text-lg mb-2 text-blue-800 dark:text-blue-300">Random Party</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400">Party game mechanics and systems</p>
-                <div className="mt-4 px-3 py-1 bg-blue-100 dark:bg-blue-800/30 text-blue-700 dark:text-blue-300 text-xs rounded-full inline-block">
+                <div className="mt-4 px-3 py-1 bg-blue-100 dark:bg-blue-800/30 text-blue-800 dark:text-blue-300 text-xs rounded-full inline-block">
                   Completed
                 </div>
               </div>
@@ -346,9 +346,9 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
             >
               <div className="text-center">
                 <div className="text-5xl mb-4">📄</div>
-                <h3 className="font-semibold text-lg mb-2 text-green-700 dark:text-green-300">RetroFuture</h3>
+                <h3 className="font-semibold text-lg mb-2 text-green-800 dark:text-green-300">RetroFuture</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400">Retro-futuristic game design document</p>
-                <div className="mt-4 px-3 py-1 bg-green-100 dark:bg-green-800/30 text-green-700 dark:text-green-300 text-xs rounded-full inline-block">
+                <div className="mt-4 px-3 py-1 bg-green-100 dark:bg-green-800/30 text-green-800 dark:text-green-300 text-xs rounded-full inline-block">
                   Completed
                 </div>
               </div>
@@ -360,8 +360,8 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
       {/* No projects message if needed */}
       {projects.length === 0 && (
         <div className="text-center py-16">
-          <p className="text-lg opacity-70">{t('personalPage.noProjects')}</p>
-          <p className="text-sm opacity-50 mt-2">{t('personalPage.workingOn')}</p>
+          <p className="text-lg opacity-70 text-gray-800 dark:text-gray-200">{t('personalPage.noProjects')}</p>
+          <p className="text-sm opacity-50 mt-2 text-gray-700 dark:text-gray-300">{t('personalPage.workingOn')}</p>
         </div>
       )}
     </div>

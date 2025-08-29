@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { useLanguage } from '@/contexts/LanguageContext';
 import enTranslations from '@/locales/en.json';
 import ruTranslations from '@/locales/ru.json';
@@ -43,10 +44,13 @@ export default function PicocadContent() {
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-green-500/20 shadow-lg hover:border-green-500/40 transition-all duration-300">
-            <img
+            <Image
               src="/images/picocad/apple_ii.gif"
               alt="Apple II Computer Model"
+              width={400}
+              height={300}
               className="w-full h-auto object-contain"
+              unoptimized
             />
             <div className="p-3">
               <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">{modelsData.appleII.title}</h4>
@@ -55,10 +59,13 @@ export default function PicocadContent() {
           </div>
           
           <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-green-500/20 shadow-lg hover:border-green-500/40 transition-all duration-300">
-            <img
+            <Image
               src="/images/picocad/atari.gif"
               alt="Atari Console Model"
+              width={400}
+              height={300}
               className="w-full h-auto object-contain"
+              unoptimized
             />
             <div className="p-3">
               <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">{modelsData.atari.title}</h4>
@@ -67,10 +74,13 @@ export default function PicocadContent() {
           </div>
           
           <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-green-500/20 shadow-lg hover:border-green-500/40 transition-all duration-300">
-            <img
+            <Image
               src="/images/picocad/brick_game_9999_in_1.gif"
               alt="Brick Game 9999 in 1"
+              width={400}
+              height={300}
               className="w-full h-auto object-contain"
+              unoptimized
             />
             <div className="p-3">
               <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">{modelsData.brickGame.title}</h4>
@@ -79,10 +89,13 @@ export default function PicocadContent() {
           </div>
           
           <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-green-500/20 shadow-lg hover:border-green-500/40 transition-all duration-300">
-            <img
+            <Image
               src="/images/picocad/hrushevka.gif"
               alt="Hrushchyovka Building"
+              width={400}
+              height={300}
               className="w-full h-auto object-contain"
+              unoptimized
             />
             <div className="p-3">
               <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">{modelsData.hrushevka.title}</h4>
@@ -91,10 +104,13 @@ export default function PicocadContent() {
           </div>
           
           <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-green-500/20 shadow-lg hover:border-green-500/40 transition-all duration-300">
-            <img
+            <Image
               src="/images/picocad/laser_tower.gif"
               alt="Laser Tower Defense"
+              width={400}
+              height={300}
               className="w-full h-auto object-contain"
+              unoptimized
             />
             <div className="p-3">
               <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">{modelsData.laserTower.title}</h4>
@@ -103,10 +119,13 @@ export default function PicocadContent() {
           </div>
           
           <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-green-500/20 shadow-lg hover:border-green-500/40 transition-all duration-300">
-            <img
+            <Image
               src="/images/picocad/playdate.gif"
               alt="Playdate Console"
+              width={400}
+              height={300}
               className="w-full h-auto object-contain"
+              unoptimized
             />
             <div className="p-3">
               <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">{modelsData.playdate.title}</h4>
@@ -115,10 +134,13 @@ export default function PicocadContent() {
           </div>
           
           <div className="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 rounded-xl overflow-hidden border-2 border-green-500/20 shadow-lg hover:border-green-500/40 transition-all duration-300">
-            <img
+            <Image
               src="/images/picocad/ricky_the_dog.gif"
               alt="Ricky the Dog Character"
+              width={400}
+              height={300}
               className="w-full h-auto object-contain"
+              unoptimized
             />
             <div className="p-3">
               <h4 className="font-semibold text-sm text-gray-700 dark:text-gray-300">{modelsData.ricky.title}</h4>

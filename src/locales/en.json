@@ -18,7 +18,9 @@
     "aboutMe": "About Me",
     "aboutMeDesc": "My story and expertise",
     "featuredProjects": "Featured Projects",
-    "picoGame": "My PICO-8 Game"
+    "picoGame": "My PICO-8 Game",
+    "workInProgress": "Work in Progress",
+    "playGameMeanwhile": "Meanwhile, you can play Celeste"
   },
   "projectsPage": {
     "title": "My Projects",
@@ -47,7 +49,7 @@
   },
   "about": {
     "title": "About Me",
-    "description": "Passionate game developer and level designer with expertise in creating immersive gaming experiences.",
+    "description": "Game Developer and Level Designer with 3+ years of commercial experience in creating immersive gaming experiences and level design.",
     "background": "Background",
     "backgroundText1": "Game developer specializing in **Level Design** and **Technical Implementation**. I focus on creating gameplay experiences that are both challenging and engaging for players.",
     "backgroundText2": "Currently working on **commercial projects** while exploring personal experiments in **Game Mechanics** and **Level Architecture**. I combine creative vision with technical problem-solving to deliver polished gaming experiences.",
