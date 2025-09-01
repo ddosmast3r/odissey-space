@@ -7,6 +7,7 @@ import Pico8Player from "@/components/Pico8Player";
 import AnimatedSubtitle from './AnimatedSubtitle';
 import { Project } from '@/lib/projects';
 import { getTranslatedProject } from '@/lib/projectTranslations';
+import { useEffect, useState } from 'react';
 
 interface HomePageProps {
   featured: Project[];
@@ -14,6 +15,26 @@ interface HomePageProps {
 
 export default function HomePage({ featured }: HomePageProps) {
   const { t } = useLanguage();
+  
+  const [isDark, setIsDark] = useState(false);
+  
+  useEffect(() => {
+    const checkTheme = () => {
+      setIsDark(document.documentElement.classList.contains('dark'));
+    };
+    
+    checkTheme();
+    
+    const observer = new MutationObserver(checkTheme);
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['class']
+    });
+    
+    return () => observer.disconnect();
+  }, []);
+  
+  console.log('Я заебался делать этот сайт');
 
   return (
     <div className="max-w-4xl mx-auto py-6 sm:py-8 md:py-16 px-2 sm:px-4">
@@ -34,25 +55,25 @@ export default function HomePage({ featured }: HomePageProps) {
       
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-12 md:mb-16">
         <Link href="/projects/professional" className="group frosted-glass p-4 md:p-6 rounded-lg transition-all duration-300">
-          <h3 className="font-semibold text-base md:text-lg mb-2 group-hover:text-green-500 font-poppins">{t('home.professionalProjects')}</h3>
+          <h3 className="font-semibold text-base md:text-lg mb-2 group-hover:text-green-500 font-poppins !text-foreground">{t('home.professionalProjects')}</h3>
           <p className="text-xs md:text-sm opacity-70">{t('home.professionalDesc')}</p>
         </Link>
         <Link href="/projects/personal" className="group frosted-glass p-4 md:p-6 rounded-lg transition-all duration-300">
-          <h3 className="font-semibold text-base md:text-lg mb-2 group-hover:text-green-500 font-poppins">{t('home.personalProjects')}</h3>
+          <h3 className="font-semibold text-base md:text-lg mb-2 group-hover:text-green-500 font-poppins !text-foreground">{t('home.personalProjects')}</h3>
           <p className="text-xs md:text-sm opacity-70">{t('home.personalDesc')}</p>
         </Link>
         <Link href="/projects" className="group frosted-glass p-4 md:p-6 rounded-lg transition-all duration-300">
-          <h3 className="font-semibold text-base md:text-lg mb-2 group-hover:text-green-500 font-poppins">{t('home.allProjects')}</h3>
+          <h3 className="font-semibold text-base md:text-lg mb-2 group-hover:text-green-500 font-poppins !text-foreground">{t('home.allProjects')}</h3>
           <p className="text-xs md:text-sm opacity-70">{t('home.allProjectsDesc')}</p>
         </Link>
         <Link href="/about" className="group frosted-glass p-4 md:p-6 rounded-lg transition-all duration-300">
-          <h3 className="font-semibold text-base md:text-lg mb-2 group-hover:text-green-500 font-poppins">{t('home.aboutMe')}</h3>
+          <h3 className="font-semibold text-base md:text-lg mb-2 group-hover:text-green-500 font-poppins !text-foreground">{t('home.aboutMe')}</h3>
           <p className="text-xs md:text-sm opacity-70">{t('home.aboutMeDesc')}</p>
         </Link>
       </div>
 
       <section>
-        <h2 className="text-2xl md:text-3xl font-bold text-center mb-6 md:mb-8 font-poppins">{t('home.featuredProjects')}</h2>
+        <h2 className="text-2xl md:text-3xl font-bold text-center mb-6 md:mb-8 font-poppins !text-foreground">{t('home.featuredProjects')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {featured.map((p) => {
             const translatedProject = getTranslatedProject(p, t);
@@ -88,7 +109,7 @@ export default function HomePage({ featured }: HomePageProps) {
                     {/* Type and Company - fixed height */}
                     <div className="text-sm opacity-70 mb-2 min-h-[24px]">
                       <div className="flex flex-wrap items-center gap-2 justify-center sm:justify-start">
-                        <span className={`px-2 py-1 rounded text-xs ${p.projectType === "professional" ? "bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300" : "bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300"}`}>
+                        <span className={`px-2 py-1 rounded text-xs ${p.projectType === "professional" ? "bg-blue-600 text-white dark:bg-blue-900/50 dark:text-blue-200" : "bg-green-600 text-white dark:bg-green-900/50 dark:text-green-200"}`}>
                           {p.projectType === "professional" ? t('projectsPage.professional') : t('projectsPage.personal')}
                         </span>
                         {p.company && <span className="font-medium">{p.company}</span>}
@@ -115,12 +136,19 @@ export default function HomePage({ featured }: HomePageProps) {
 
       <section className="mt-12 md:mt-16">
         <div className="text-center mb-4">
-          <span className="inline-block px-4 py-2 text-xs font-medium bg-yellow-100 text-yellow-800 dark:bg-yellow-900/30 dark:text-yellow-300 rounded-lg border border-yellow-200 dark:border-yellow-700">
-            <div>⚠️ {t('home.workInProgress')}</div>
+          <span 
+            className="inline-block px-4 py-2 text-xs font-medium rounded-lg border-2"
+            style={{ 
+              backgroundColor: isDark ? 'rgba(251, 191, 36, 0.2)' : 'rgba(251, 191, 36, 0.9)',
+              color: isDark ? 'white' : 'black',
+              borderColor: isDark ? 'rgba(251, 191, 36, 0.5)' : '#f59e0b'
+            }}
+          >
+            <div>🚧 {t('home.workInProgress')}</div>
             <div className="mt-1">{t('home.playGameMeanwhile')}</div>
           </span>
         </div>
-        <h2 className="text-2xl md:text-3xl font-bold text-center mb-6 md:mb-8 font-poppins">{t('home.picoGame')}</h2>
+        <h2 className="text-2xl md:text-3xl font-bold text-center mb-6 md:mb-8 font-poppins !text-foreground">{t('home.picoGame')}</h2>
         <div className="flex justify-center px-4">
           <div className="w-full max-w-lg mx-auto">
             <Pico8Player width={512} height={512} />

@@ -43,16 +43,33 @@
   },
   "personalPage": {
     "title": "Personal Projects",
-    "description": "Passion projects, experiments, and creative explorations where I push boundaries and explore new ideas in game design and development.",
+    "description": "Passion projects, experiments, and creative explorations where I push boundaries and explore new ideas in <strong>Game Design</strong> and development.",
     "noProjects": "No personal projects yet.",
-    "workingOn": "Currently working on some exciting experiments!"
+    "workingOn": "Currently working on some exciting experiments!",
+    "gddSectionTitle": "Game Design Documents",
+    "gddSectionDesc": "Collection of Game Design documentation and concept papers",
+    "dreamFromSuffering": {
+      "title": "Dream from Suffering",
+      "description": "Horror-themed game design concept",
+      "status": "Completed"
+    },
+    "randomParty": {
+      "title": "Random Party",
+      "description": "Party game mechanics and systems",
+      "status": "Completed"
+    },
+    "retroFuture": {
+      "title": "RetroFuture",
+      "description": "Retro-futuristic game design document",
+      "status": "Completed"
+    }
   },
   "about": {
     "title": "About Me",
     "description": "Game Developer and Level Designer with 3+ years of commercial experience in creating immersive gaming experiences and level design.",
     "background": "Background",
-    "backgroundText1": "Game developer specializing in **Level Design** and **Technical Implementation**. I focus on creating gameplay experiences that are both challenging and engaging for players.",
-    "backgroundText2": "Currently working on **commercial projects** while exploring personal experiments in **Game Mechanics** and **Level Architecture**. I combine creative vision with technical problem-solving to deliver polished gaming experiences.",
+    "backgroundText1": "Game developer specializing in <strong>Level Design</strong> and <strong>Technical Implementation</strong>. I focus on creating gameplay experiences that are both challenging and engaging for players.",
+    "backgroundText2": "Currently working on <strong>commercial projects</strong> while exploring personal experiments in <strong>Game Mechanics</strong> and <strong>Level Architecture</strong>. I combine creative vision with technical problem-solving to deliver polished gaming experiences.",
     "skillsTitle": "Skills & Expertise",
     "gameDevTitle": "Game Development",
     "technicalTitle": "Technical Skills",
@@ -60,7 +77,7 @@
     "educationUniversity": "SUAI, Saint Petersburg",
     "educationDegree": "Business Informatics, Bachelor's Degree (2018-2022)",
     "workTogether": "Let's Work Together",
-    "workTogetherText": "Always open to **new opportunities** and **collaborations**. Whether it's a **commercial project** or an **innovative experiment**, let's create something amazing together.",
+    "workTogetherText": "Always open to <strong>new opportunities</strong> and <strong>collaborations</strong>. Whether it's a <strong>commercial project</strong> or an <strong>innovative experiment</strong>, let's create something amazing together.",
     "getInTouch": "Get In Touch",
     "downloadResume": "Download Resume"
   },
@@ -108,7 +125,7 @@
           "Built systems for progression and player analytics",
           "Worked with programmers on complex features"
         ],
-        "finalText": "**Sherlock** taught me how to create engaging gameplay at commercial scale while keeping high technical standards."
+        "finalText": "<strong>Sherlock</strong> taught me how to create engaging gameplay at commercial scale while keeping high technical standards."
       }
     },
     "empire": {
@@ -146,7 +163,7 @@
         "impactLearningTitle": "Impact & Learning",
         "technicalGrowthTitle": "📈 Technical Growth",
         "operationalExcellenceTitle": "🚀 Operational Excellence",
-        "finalText": "**Empire of Vampire** taught me how to work with complex systems and keep everything stable in production.",
+        "finalText": "<strong>Empire of Vampire</strong> taught me how to work with complex systems and keep everything stable in production.",
         "technicalGrowthItems": [
           "Backend Integration: Deep understanding of client-server architecture",
           "Data Management: Efficient workflows for large-scale configuration management"
@@ -188,43 +205,43 @@
           "Collaborated using Git for asset management", 
           "Maintained design docs and technical specs"
         ],
-        "finalText": "**Stint: Rift Apart** was the beginning of my professional journey, demonstrating my commitment to quality design and technical excellence in commercial game development.",
+        "finalText": "<strong>Stint: Rift Apart</strong> was the beginning of my professional journey, demonstrating my commitment to quality design and technical excellence in commercial game development.",
         "projectImpactTitle": "Project Impact",
         "professionalMilestonesTitle": "🏆 Professional Milestones",
         "professionalMilestonesItems": [
-          "**Commercial Experience:** First published game credit as Level Designer",
-          "**Technical Foundation:** Solid understanding of Unity-based development workflow",
-          "**Design Methodology:** Structured approach to level design and player experience"
+          "<strong>Commercial Experience:</strong> First published game credit as Level Designer",
+          "<strong>Technical Foundation:</strong> Solid understanding of Unity-based development workflow",
+          "<strong>Design Methodology:</strong> Structured approach to level design and player experience"
         ],
         "careerFoundationTitle": "🌟 Career Foundation",
         "careerFoundationItems": [
-          "**Professional Network:** Connections within the game development industry",
-          "**Portfolio Foundation:** Demonstrated ability to deliver commercial-quality content"
+          "<strong>Professional Network:</strong> Connections within the game development industry",
+          "<strong>Portfolio Foundation:</strong> Demonstrated ability to deliver commercial-quality content"
         ],
         "technologiesTitle": "Technologies & Tools",
         "coreToolsTitle": "🛠️ Core Tools",
         "coreToolsItems": [
-          "**Level Design:** Tiled Map Editor for tile-based level creation",
-          "**Game Engine:** Unity 3D for scene implementation and game logic",
-          "**Version Control:** Git for collaborative development workflow"
+          "<strong>Level Design:</strong> Tiled Map Editor for tile-based level creation",
+          "<strong>Game Engine:</strong> Unity 3D for scene implementation and game logic",
+          "<strong>Version Control:</strong> Git for collaborative development workflow"
         ],
         "workflowProcessTitle": "⚡ Workflow & Process",
         "workflowProcessItems": [
-          "**Documentation:** Design documents and technical specifications",
-          "**Testing:** Playtesting protocols and feedback integration"
+          "<strong>Documentation:</strong> Design documents and technical specifications",
+          "<strong>Testing:</strong> Playtesting protocols and feedback integration"
         ],
         "careerDevelopmentTitle": "Career Development",
         "skillsEstablishedTitle": "📈 Skills Established",
         "skillsEstablishedItems": [
-          "**Quality Design:** Proving my ability to deliver commercial-quality level design",
-          "**Technical Proficiency:** Building technical skills in industry-standard tools"
+          "<strong>Quality Design:</strong> Proving my ability to deliver commercial-quality level design",
+          "<strong>Technical Proficiency:</strong> Building technical skills in industry-standard tools"
         ],
         "professionalGrowthTitle": "🚀 Professional Growth",
         "professionalGrowthItems": [
-          "**Workflow Development:** Developing professional workflow and collaboration practices",
-          "**Future Foundation:** Creating a foundation for future projects and opportunities"
+          "<strong>Workflow Development:</strong> Developing professional workflow and collaboration practices",
+          "<strong>Future Foundation:</strong> Creating a foundation for future projects and opportunities"
         ],
-        "conclusionText": "**Stint: Rift Apart** represents the beginning of my professional journey as a game developer, demonstrating my commitment to quality design and technical excellence in commercial game development."
+        "conclusionText": "<strong>Stint: Rift Apart</strong> represents the beginning of my professional journey as a game developer, demonstrating my commitment to quality design and technical excellence in commercial game development."
       }
     },
     "twinTemples": {
@@ -292,30 +309,30 @@
         "toolsTechniquesTitle": "Tools & Techniques",
         "primaryToolsTitle": "🛠️ Primary Tools",
         "primaryToolsItems": [
-          "**picoCAD:** Main 3D modeling tool for low-poly creation",
-          "**GIF Creation:** Animation tools for model previews",
-          "**Pixel Art Tools:** Texture creation and color palette work"
+          "<strong>picoCAD:</strong> Main 3D modeling tool for low-poly creation",
+          "<strong>GIF Creation:</strong> Animation tools for model previews",
+          "<strong>Pixel Art Tools:</strong> Texture creation and color palette work"
         ],
         "specializationsTitle": "⚡ Specializations",
         "specializationsItems": [
-          "**Pixel Art 3D:** Combining 2D pixel aesthetics with 3D form",
-          "**Low-Poly Design:** Maximum expression through minimal geometry",
-          "**Animated Previews:** GIF animations showcasing model details"
+          "<strong>Pixel Art 3D:</strong> Combining 2D pixel aesthetics with 3D form",
+          "<strong>Low-Poly Design:</strong> Maximum expression through minimal geometry",
+          "<strong>Animated Previews:</strong> GIF animations showcasing model details"
         ],
         "learningDevelopmentTitle": "Learning & Development",
         "skillsDevelopedTitle": "📈 Skills Developed",
         "skillsDevelopedItems": [
-          "**3D Fundamentals:** Understanding of mesh topology, edge flow, and polygon optimization",
-          "**Artistic Eye:** Color theory, composition, and visual storytelling in 3D space",
-          "**Technical Workflow:** Efficient modeling pipelines and asset organization"
+          "<strong>3D Fundamentals:</strong> Understanding of mesh topology, edge flow, and polygon optimization",
+          "<strong>Artistic Eye:</strong> Color theory, composition, and visual storytelling in 3D space",
+          "<strong>Technical Workflow:</strong> Efficient modeling pipelines and asset organization"
         ],
         "futureGoalsTitle": "🚀 Future Goals", 
         "futureGoalsItems": [
-          "**Animation:** Character animation and motion graphics",
-          "**Sculpting:** Organic modeling and detail work using Blender's sculpting tools",
-          "**Real-time Assets:** Game-ready models optimized for Unity and Unreal Engine"
+          "<strong>Animation:</strong> Character animation and motion graphics",
+          "<strong>Sculpting:</strong> Organic modeling and detail work using Blender's sculpting tools",
+          "<strong>Real-time Assets:</strong> Game-ready models optimized for Unity and Unreal Engine"
         ],
-        "conclusionText": "This **PicoCad Collection** represents my exploration of low-poly 3D modeling, combining the charm of pixel art with three-dimensional form to create a unique aesthetic that celebrates simplicity and creativity.",
+        "conclusionText": "This <strong>PicoCad Collection</strong> represents my exploration of low-poly 3D modeling, combining the charm of pixel art with three-dimensional form to create a unique aesthetic that celebrates simplicity and creativity.",
         "models": {
           "appleII": {
             "title": "Apple II Computer",

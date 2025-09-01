@@ -47,7 +47,7 @@ const timelineData: TimelineItem[] = [
 export default function CareerTimeline() {
   return (
     <div className="w-full">
-      <h3 className="text-xl font-semibold mb-6">Career Timeline</h3>
+      <h3 className="text-xl font-semibold mb-6 !text-foreground">Career Timeline</h3>
       
       {/* Desktop Timeline */}
       <div className="hidden md:block relative">
@@ -68,36 +68,26 @@ export default function CareerTimeline() {
               {/* Content card */}
               <div className="pt-6">
                 <div className={`p-3 rounded-lg border-2 ${
-                  item.color === 'blue' ? 'border-blue-200 bg-blue-50 dark:border-blue-700 dark:bg-blue-900/20' :
-                  item.color === 'green' ? 'border-green-200 bg-green-50 dark:border-green-700 dark:bg-green-900/20' :
-                  item.color === 'purple' ? 'border-purple-200 bg-purple-50 dark:border-purple-700 dark:bg-purple-900/20' :
-                  'border-red-200 bg-red-50 dark:border-red-700 dark:bg-red-900/20'
+                  item.color === 'blue' ? 'border-blue-300 bg-blue-100 dark:border-blue-700 dark:bg-blue-900/20' :
+                  item.color === 'green' ? 'border-green-300 bg-green-100 dark:border-green-700 dark:bg-green-900/20' :
+                  item.color === 'purple' ? 'border-purple-300 bg-purple-100 dark:border-purple-700 dark:bg-purple-900/20' :
+                  'border-red-300 bg-red-100 dark:border-red-700 dark:bg-red-900/20'
                 }`}>
-                  <div className={`text-xs font-medium mb-1 ${
-                    item.color === 'blue' ? 'text-blue-600 dark:text-blue-400' :
-                    item.color === 'green' ? 'text-green-600 dark:text-green-400' :
-                    item.color === 'purple' ? 'text-purple-600 dark:text-purple-400' :
-                    'text-red-600 dark:text-red-400'
-                  }`}>
+                  <div className={`text-xs font-medium mb-1 !text-foreground`}>
                     {item.period}
                   </div>
                   
-                  <div className="font-semibold text-xs mb-1 break-words">
+                  <div className="font-semibold text-xs mb-1 break-words !text-foreground">
                     {item.title}
                   </div>
                   
                   {item.company && (
-                    <div className={`text-xs font-medium mb-1 break-words ${
-                      item.color === 'blue' ? 'text-blue-800 dark:text-blue-300' :
-                      item.color === 'green' ? 'text-green-800 dark:text-green-300' :
-                      item.color === 'purple' ? 'text-purple-700 dark:text-purple-300' :
-                      'text-red-700 dark:text-red-300'
-                    }`}>
+                    <div className={`text-xs font-medium mb-1 break-words !text-foreground`}>
                       {item.company}
                     </div>
                   )}
                   
-                  <div className="text-xs opacity-80 break-words">
+                  <div className="text-xs break-words !text-foreground">
                     {item.description}
                   </div>
                   
@@ -105,8 +95,8 @@ export default function CareerTimeline() {
                   <div className="mt-2">
                     <span className={`inline-block px-2 py-1 text-xs rounded-full ${
                       item.type === 'education' 
-                        ? 'bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300' 
-                        : 'bg-gray-100 text-gray-700 dark:bg-gray-700 dark:text-gray-300'
+                        ? 'bg-blue-500 text-white dark:bg-blue-900/30 dark:text-blue-300' 
+                        : 'bg-gray-600 text-white dark:bg-gray-700 dark:text-gray-300'
                     }`}>
                       {item.type === 'education' ? '🎓 Study' : '💼 Work'}
                     </span>
@@ -139,43 +129,33 @@ export default function CareerTimeline() {
               {/* Content */}
               <div className="ml-4 flex-1">
                 <div className={`p-3 rounded-lg border ${
-                  item.color === 'blue' ? 'border-blue-200 bg-blue-50 dark:border-blue-700 dark:bg-blue-900/20' :
-                  item.color === 'green' ? 'border-green-200 bg-green-50 dark:border-green-700 dark:bg-green-900/20' :
-                  item.color === 'purple' ? 'border-purple-200 bg-purple-50 dark:border-purple-700 dark:bg-purple-900/20' :
-                  'border-red-200 bg-red-50 dark:border-red-700 dark:bg-red-900/20'
+                  item.color === 'blue' ? 'border-blue-300 bg-blue-100 dark:border-blue-700 dark:bg-blue-900/20' :
+                  item.color === 'green' ? 'border-green-300 bg-green-100 dark:border-green-700 dark:bg-green-900/20' :
+                  item.color === 'purple' ? 'border-purple-300 bg-purple-100 dark:border-purple-700 dark:bg-purple-900/20' :
+                  'border-red-300 bg-red-100 dark:border-red-700 dark:bg-red-900/20'
                 }`}>
-                  <div className={`text-xs font-medium mb-1 ${
-                    item.color === 'blue' ? 'text-blue-600 dark:text-blue-400' :
-                    item.color === 'green' ? 'text-green-600 dark:text-green-400' :
-                    item.color === 'purple' ? 'text-purple-600 dark:text-purple-400' :
-                    'text-red-600 dark:text-red-400'
-                  }`}>
+                  <div className={`text-xs font-medium mb-1 !text-foreground`}>
                     {item.period}
                   </div>
                   
-                  <div className="font-semibold text-xs mb-1 break-words">
+                  <div className="font-semibold text-xs mb-1 break-words !text-foreground">
                     {item.title}
                   </div>
                   
                   {item.company && (
-                    <div className={`text-xs font-medium mb-1 break-words ${
-                      item.color === 'blue' ? 'text-blue-800 dark:text-blue-300' :
-                      item.color === 'green' ? 'text-green-800 dark:text-green-300' :
-                      item.color === 'purple' ? 'text-purple-700 dark:text-purple-300' :
-                      'text-red-700 dark:text-red-300'
-                    }`}>
+                    <div className={`text-xs font-medium mb-1 break-words !text-foreground`}>
                       {item.company}
                     </div>
                   )}
                   
-                  <div className="text-xs opacity-80 mb-2 break-words">
+                  <div className="text-xs mb-2 break-words !text-foreground">
                     {item.description}
                   </div>
                   
                   <span className={`inline-block px-2 py-1 text-xs rounded-full ${
                     item.type === 'education' 
-                      ? 'bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300' 
-                      : 'bg-gray-100 text-gray-700 dark:bg-gray-700 dark:text-gray-300'
+                      ? 'bg-blue-500 text-white dark:bg-blue-900/30 dark:text-blue-300' 
+                      : 'bg-gray-600 text-white dark:bg-gray-700 dark:text-gray-300'
                   }`}>
                     {item.type === 'education' ? '🎓 Study' : '💼 Work'}
                   </span>

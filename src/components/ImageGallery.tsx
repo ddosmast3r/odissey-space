@@ -90,16 +90,19 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
       {/* Thumbnails */}
       {images.length > 1 && (
         <div className="mt-4 md:mt-6">
-          <div className="flex gap-2 md:gap-3 justify-center overflow-x-auto pb-2 px-2">
+          <div className="flex gap-4 md:gap-5 justify-center overflow-x-auto pb-6 px-6 py-4">
             {images.map((image, index) => (
               <button
                 key={index}
                 onClick={() => goToSlide(index)}
                 className={`relative w-16 h-16 md:w-20 md:h-20 rounded-lg overflow-hidden flex-shrink-0 border-2 transition-all duration-300 touch-manipulation ${
                   index === currentIndex
-                    ? "border-green-500 scale-110 shadow-lg shadow-green-500/40"
-                    : "border-green-500/40 hover:border-green-500/70 active:border-green-500 hover:scale-105 active:scale-95"
+                    ? "border-green-500 scale-110 shadow-lg shadow-green-500/30 z-10"
+                    : "border-green-500/40 hover:border-green-500/70 active:border-green-500 hover:scale-105 active:scale-95 hover:shadow-lg hover:shadow-green-500/20 z-0"
                 }`}
+                style={{ 
+                  filter: index === currentIndex ? 'drop-shadow(0 0 8px rgba(34, 197, 94, 0.25))' : undefined
+                }}
               >
                 <Image
                   src={image.src}

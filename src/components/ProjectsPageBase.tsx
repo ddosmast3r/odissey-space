@@ -21,10 +21,11 @@ export default function ProjectsPageBase({
   return (
     <div className="max-w-4xl mx-auto py-16 px-4">
       <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold mb-4 text-gray-900 dark:text-gray-100">{title}</h1>
-        <p className="text-lg opacity-70 max-w-2xl mx-auto text-gray-800 dark:text-gray-200">
-          {description}
-        </p>
+        <h1 className="text-4xl font-bold mb-4 !text-foreground">{title}</h1>
+        <p 
+          className="text-lg opacity-80 max-w-2xl mx-auto !text-foreground"
+          dangerouslySetInnerHTML={{ __html: description }}
+        />
       </div>
       
       {projects.length > 0 ? (

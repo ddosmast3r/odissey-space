@@ -2,16 +2,35 @@
 
 import { useLanguage } from '@/contexts/LanguageContext';
 import ImageGallery from '@/components/ImageGallery';
+import { useEffect, useState } from 'react';
 
 export default function RocketContent() {
   const { t } = useLanguage();
+  
+  const [isDark, setIsDark] = useState(false);
+  
+  useEffect(() => {
+    const checkTheme = () => {
+      setIsDark(document.documentElement.classList.contains('dark'));
+    };
+    
+    checkTheme();
+    
+    const observer = new MutationObserver(checkTheme);
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['class']
+    });
+    
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <>
       <div className="frosted-glass my-12 p-8 bg-gradient-to-br from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20 rounded-lg border-2 border-blue-200/40 dark:border-blue-700/40 transition-all duration-300 hover:shadow-lg hover:scale-105">
         <div className="text-center mb-6">
           <div className="text-6xl mb-4">🚀</div>
-          <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-300">{t('projects.rocket.content.galleryTitle')}</h3>
+          <h3 className="text-2xl font-bold mb-4" style={{ color: isDark ? 'white' : 'black' }}>{t('projects.rocket.content.galleryTitle')}</h3>
           <div className="text-lg opacity-80 mb-6 max-w-2xl mx-auto">
             {t('projects.rocket.content.galleryDescription')}
           </div>
@@ -54,20 +73,20 @@ export default function RocketContent() {
       </div>
 
       <div className="frosted-glass p-6 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 my-8">
-        <h2 className="text-2xl font-bold mb-6 text-gray-700 dark:text-gray-300">{t('projects.rocket.content.projectDescription')}</h2>
+        <h2 className="text-2xl font-bold mb-6" style={{ color: isDark ? 'white' : 'black' }}>{t('projects.rocket.content.projectDescription')}</h2>
         <div className="text-base leading-relaxed mb-6">
           {t('projects.rocket.content.projectText')}
         </div>
       </div>
 
       <div className="frosted-glass p-6 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 my-8">
-        <h2 className="text-2xl font-bold mb-6 text-gray-700 dark:text-gray-300">{t('projects.rocket.content.gameFeatures')}</h2>
+        <h2 className="text-2xl font-bold mb-6" style={{ color: isDark ? 'white' : 'black' }}>{t('projects.rocket.content.gameFeatures')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="space-y-4">
             <div className="flex items-start space-x-3">
               <div className="text-2xl">🎮</div>
               <div>
-                <h4 className="font-semibold text-blue-600 dark:text-blue-400 mb-2">{t('projects.rocket.content.feature1Title')}</h4>
+                <h4 className="font-semibold mb-2" style={{ color: isDark ? 'white' : 'black' }}>{t('projects.rocket.content.feature1Title')}</h4>
                 <p className="text-sm text-gray-600 dark:text-gray-400">{t('projects.rocket.content.feature1Description')}</p>
               </div>
             </div>
@@ -75,7 +94,7 @@ export default function RocketContent() {
             <div className="flex items-start space-x-3">
               <div className="text-2xl">🚀</div>
               <div>
-                <h4 className="font-semibold text-green-600 dark:text-green-400 mb-2">{t('projects.rocket.content.feature2Title')}</h4>
+                <h4 className="font-semibold mb-2" style={{ color: isDark ? 'white' : 'black' }}>{t('projects.rocket.content.feature2Title')}</h4>
                 <p className="text-sm text-gray-600 dark:text-gray-400">{t('projects.rocket.content.feature2Description')}</p>
               </div>
             </div>
@@ -85,7 +104,7 @@ export default function RocketContent() {
             <div className="flex items-start space-x-3">
               <div className="text-2xl">🪨</div>
               <div>
-                <h4 className="font-semibold text-purple-600 dark:text-purple-400 mb-2">{t('projects.rocket.content.feature3Title')}</h4>
+                <h4 className="font-semibold mb-2" style={{ color: isDark ? 'white' : 'black' }}>{t('projects.rocket.content.feature3Title')}</h4>
                 <p className="text-sm text-gray-600 dark:text-gray-400">{t('projects.rocket.content.feature3Description')}</p>
               </div>
             </div>
@@ -93,7 +112,7 @@ export default function RocketContent() {
             <div className="flex items-start space-x-3">
               <div className="text-2xl">⭐</div>
               <div>
-                <h4 className="font-semibold text-orange-600 dark:text-orange-400 mb-2">{t('projects.rocket.content.feature4Title')}</h4>
+                <h4 className="font-semibold mb-2" style={{ color: isDark ? 'white' : 'black' }}>{t('projects.rocket.content.feature4Title')}</h4>
                 <p className="text-sm text-gray-600 dark:text-gray-400">{t('projects.rocket.content.feature4Description')}</p>
               </div>
             </div>
@@ -102,10 +121,10 @@ export default function RocketContent() {
       </div>
 
       <div className="frosted-glass p-6 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 my-8">
-        <h2 className="text-2xl font-bold mb-4 text-gray-700 dark:text-gray-300">{t('projects.rocket.content.goalTitle')}</h2>
+        <h2 className="text-2xl font-bold mb-4" style={{ color: isDark ? 'white' : 'black' }}>{t('projects.rocket.content.goalTitle')}</h2>
         <div className="text-center p-6 bg-gradient-to-r from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20 rounded-lg border border-blue-200 dark:border-blue-700">
           <div className="text-4xl mb-4">🎯</div>
-          <div className="text-lg font-medium text-gray-700 dark:text-gray-300">
+          <div className="text-lg font-medium" style={{ color: isDark ? 'white' : 'black' }}>
             {t('projects.rocket.content.goalDescription')}
           </div>
         </div>

@@ -28,7 +28,7 @@ export default function ProjectDescription({ projectSlug }: ProjectDescriptionPr
                 This is a level design for an <strong>Action-Adventure</strong> game. It is intended to serve as the final level of the first chapter while incorporating tutorial elements including parkour, environmental interaction, and stealth mechanics.
               </p>
               <div className="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-400 p-4 rounded-r-lg my-4">
-                <p className="text-amber-800 dark:text-amber-200">
+                <p className="!text-black dark:!text-white font-medium">
                   <strong>Important note:</strong> This level is not yet playable - full climbing mechanics, combat encounters, wall climbing systems and other gameplay features are still in development.
                 </p>
               </div>
@@ -44,7 +44,7 @@ export default function ProjectDescription({ projectSlug }: ProjectDescriptionPr
                 Это уровень для игры в жанре Action-Adventure. Предполагается, что он станет завершающим для первой главы и при этом содержит некоторые обучающие элементы (паркур, взаимодействие с окружением, стелс).
               </p>
               <div className="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-400 p-4 rounded-r-lg my-4">
-                <p className="text-amber-800 dark:text-amber-200">
+                <p className="!text-black dark:!text-white font-medium">
                   <strong>Важно отметить:</strong> данный уровень не является играбельным - пока отсутствуют полноценные механики скалолазания, боевых столкновений, лазания по стенам и так далее.
                 </p>
               </div>
