@@ -22,7 +22,7 @@ export default function EmpireOfVampireServerContent({ language = 'en' }: Empire
             className="w-full h-full"
           ></iframe>
         </div>
-        <div className="text-center text-sm opacity-70 mt-3">
+        <div className="text-center text-sm opacity-80 mt-3 !text-foreground">
           Official gameplay trailer showcasing vampire strategy mechanics
         </div>
       </div>
@@ -47,8 +47,8 @@ export default function EmpireOfVampireServerContent({ language = 'en' }: Empire
       </div>
 
       <div className="frosted-glass p-6 rounded-lg  my-8">
-        <h2 className="text-2xl font-bold mb-4 text-gray-700 dark:text-gray-300">{content.projectOverview}</h2>
-        <div className="text-base leading-relaxed">
+        <h2 className="text-2xl font-bold mb-4 !text-foreground">{content.projectOverview}</h2>
+        <div className="text-base leading-relaxed !text-foreground">
           {content.projectOverviewText}
         </div>
       </div>
@@ -56,7 +56,7 @@ export default function EmpireOfVampireServerContent({ language = 'en' }: Empire
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
         <div className="frosted-glass rounded-lg p-6 bg-gradient-to-br from-purple-50 to-purple-100 dark:from-purple-900/20 dark:to-purple-800/20 ">
           <h4 className="font-semibold text-lg mb-3 text-purple-700 dark:text-purple-300">{content.questSystemTitle}</h4>
-          <ul className="space-y-2 text-sm">
+          <ul className="space-y-2 text-sm !text-foreground">
             {content.questSystemItems.map((item: string, index: number) => (
               <li key={index}>• {item}</li>
             ))}
@@ -65,7 +65,7 @@ export default function EmpireOfVampireServerContent({ language = 'en' }: Empire
         
         <div className="frosted-glass rounded-lg p-6 bg-gradient-to-br from-red-50 to-red-100 dark:from-red-900/20 dark:to-red-800/20 ">
           <h4 className="font-semibold text-lg mb-3 text-red-700 dark:text-red-300">{content.gameContentTitle}</h4>
-          <ul className="space-y-2 text-sm">
+          <ul className="space-y-2 text-sm !text-foreground">
             {content.gameContentItems.map((item: string, index: number) => (
               <li key={index}>• {item}</li>
             ))}
@@ -74,7 +74,7 @@ export default function EmpireOfVampireServerContent({ language = 'en' }: Empire
         
         <div className="frosted-glass rounded-lg p-6 bg-gradient-to-br from-blue-50 to-blue-100 dark:from-blue-900/20 dark:to-blue-800/20 ">
           <h4 className="font-semibold text-lg mb-3 text-blue-700 dark:text-blue-300">{content.dataPipelineTitle}</h4>
-          <ul className="space-y-2 text-sm">
+          <ul className="space-y-2 text-sm !text-foreground">
             {content.dataPipelineItems.map((item: string, index: number) => (
               <li key={index}>• {item}</li>
             ))}
@@ -84,17 +84,17 @@ export default function EmpireOfVampireServerContent({ language = 'en' }: Empire
 
       <div className="frosted-glass p-6 bg-gradient-to-r from-amber-50 to-orange-50 dark:from-amber-900/20 dark:to-orange-900/20 rounded-lg  my-8">
         <h4 className="font-semibold text-lg mb-3 text-amber-700 dark:text-amber-300">{content.technicalFocusTitle}</h4>
-        <div className="text-sm leading-relaxed">
+        <div className="text-sm leading-relaxed !text-foreground">
           {content.technicalFocusText}
         </div>
       </div>
 
       <div className="frosted-glass p-6 rounded-lg  my-8">
-        <h2 className="text-2xl font-bold mb-6 text-gray-700 dark:text-gray-300">{content.technologiesTitle}</h2>
+        <h2 className="text-2xl font-bold mb-6 !text-foreground">{content.technologiesTitle}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div>
             <h4 className="font-semibold text-lg mb-3 text-blue-600 dark:text-blue-400">{content.developmentStackTitle}</h4>
-            <ul className="space-y-2 text-sm">
+            <ul className="space-y-2 text-sm !text-foreground">
               <li><strong>Game Engine:</strong> Unity 2022.3 LTS</li>
               <li><strong>Data Formats:</strong> JSON, CSV, Google Sheets integration</li>
               <li><strong>Version Control:</strong> Git</li>
@@ -102,7 +102,7 @@ export default function EmpireOfVampireServerContent({ language = 'en' }: Empire
           </div>
           <div>
             <h4 className="font-semibold text-lg mb-3 text-green-600 dark:text-green-400">{content.integrationTestingTitle}</h4>
-            <ul className="space-y-2 text-sm">
+            <ul className="space-y-2 text-sm !text-foreground">
               {content.integrationTestingItems.map((item: string, index: number) => (
                 <li key={index}>• {item}</li>
               ))}
@@ -112,11 +112,11 @@ export default function EmpireOfVampireServerContent({ language = 'en' }: Empire
       </div>
 
       <div className="frosted-glass p-6 rounded-lg  my-8">
-        <h2 className="text-2xl font-bold mb-6 text-gray-700 dark:text-gray-300">{content.impactLearningTitle}</h2>
+        <h2 className="text-2xl font-bold mb-6 !text-foreground">{content.impactLearningTitle}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div>
             <h4 className="font-semibold text-lg mb-3 text-purple-600 dark:text-purple-400">{content.technicalGrowthTitle}</h4>
-            <ul className="space-y-3 text-sm">
+            <ul className="space-y-3 text-sm !text-foreground">
               {content.technicalGrowthItems.map((item: string, index: number) => (
                 <li key={index}>• {item}</li>
               ))}
@@ -124,7 +124,7 @@ export default function EmpireOfVampireServerContent({ language = 'en' }: Empire
           </div>
           <div>
             <h4 className="font-semibold text-lg mb-3 text-orange-600 dark:text-orange-400">{content.operationalExcellenceTitle}</h4>
-            <ul className="space-y-3 text-sm">
+            <ul className="space-y-3 text-sm !text-foreground">
               {content.operationalExcellenceItems.map((item: string, index: number) => (
                 <li key={index}>• {item}</li>
               ))}
@@ -133,11 +133,7 @@ export default function EmpireOfVampireServerContent({ language = 'en' }: Empire
         </div>
         
         <div className="mt-6 p-4 bg-gradient-to-r from-green-50 to-green-100 dark:from-green-900/20 dark:to-green-800/20 rounded-lg border border-green-200 dark:border-green-700">
-          <div className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">
-            {content.finalText.split('**').map((part: string, index: number) => 
-              index % 2 === 1 ? <strong key={index}>{part}</strong> : part
-            )}
-          </div>
+          <div className="text-sm leading-relaxed !text-foreground" dangerouslySetInnerHTML={{ __html: content.finalText }} />
         </div>
       </div>
     </div>

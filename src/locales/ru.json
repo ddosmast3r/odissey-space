@@ -43,16 +43,33 @@
   },
   "personalPage": {
     "title": "Личные проекты",
-    "description": "Проекты по душе, эксперименты и творческие исследования, где я раздвигаю границы и изучаю новые идеи в game design и разработке.",
+    "description": "Проекты по душе, эксперименты и творческие исследования, где я раздвигаю границы и изучаю новые идеи в <strong>Game Design</strong> и разработке.",
     "noProjects": "Пока нет личных проектов.",
-    "workingOn": "Сейчас работаю над интересными экспериментами!"
+    "workingOn": "Сейчас работаю над интересными экспериментами!",
+    "gddSectionTitle": "Документы Game Design",
+    "gddSectionDesc": "Коллекция документации по Game Design и концептуальных материалов",
+    "dreamFromSuffering": {
+      "title": "Dream from Suffering",
+      "description": "Концепт игры в жанре хоррор",
+      "status": "Завершено"
+    },
+    "randomParty": {
+      "title": "Random Party",
+      "description": "Механики и системы party-игры",
+      "status": "Завершено"
+    },
+    "retroFuture": {
+      "title": "RetroFuture",
+      "description": "Ретро-футуристический game design документ",
+      "status": "Завершено"
+    }
   },
   "about": {
     "title": "Обо мне",
     "description": "Game Developer и Level Designer с 3+ годами коммерческого опыта в создании игровых механик и дизайне уровней.",
     "background": "Обо мне",
-    "backgroundText1": "**Game Developer**, специализирующийся на **Level Design** и **Technical Design**. Сосредоточен на создании игрового опыта, который одновременно является вызовом и увлекательным для игроков.",
-    "backgroundText2": "Работаю над **коммерческими проектами**, изучая при этом личные эксперименты в **Game Mechanics** и **Level Architecture**. Сочетаю **творческое видение** с **техническим решением задач** для создания качественного игрового опыта.",
+    "backgroundText1": "<strong>Game Developer</strong>, специализирующийся на <strong>Level Design</strong> и <strong>Technical Design</strong>. Сосредоточен на создании игрового опыта, который одновременно является вызовом и увлекательным для игроков.",
+    "backgroundText2": "Работаю над <strong>коммерческими проектами</strong>, изучая при этом личные эксперименты в <strong>Game Mechanics</strong> и <strong>Level Architecture</strong>. Сочетаю <strong>творческое видение</strong> с <strong>техническим решением задач</strong> для создания качественного игрового опыта.",
     "skillsTitle": "Навыки и экспертиза",
     "gameDevTitle": "Game Development",
     "technicalTitle": "Технические скиллы",
@@ -249,7 +266,7 @@
         "wipText": "Проект в активной разработке. Игровые механики, дополнительный концепт-арт и интерактивные прототипы будут добавляться по мере развития.",
         "bossDesignTitle": "Дизайн Triangle Boss",
         "bossDesignDesc": "Концепт боя с боссом на основе геометрических треугольных механик, стратегических боевых паттернов и динамических игровых элементов.",
-        "levelDesignConcept": "Концепт Level Design",
+        "levelDesignConcept": "Level Design концепт",
         "conceptDesc": "Изначальный концепт и схема механик для боя с Triangle Boss",
         "conceptCaption": "Концепт level design и схема механик босса",
         "projectOverview": "Обзор проекта",

@@ -43,29 +43,29 @@ export default function ProjectCard({ project, priority = false }: { project: Pr
         )}
         
         <div className="flex-1 min-w-0">
-          <div className="text-lg md:text-xl font-semibold mb-2 group-hover:text-green-500 transition-colors font-poppins text-gray-900 dark:text-gray-100">
+          <div className="text-lg md:text-xl font-semibold mb-2 group-hover:text-green-500 transition-colors font-poppins !text-foreground">
             {translatedProject.title}
           </div>
           
           <div className="flex items-center gap-3 mb-3">
             <span className={`px-3 py-1 rounded-full text-xs font-medium ${
               project.projectType === "professional" 
-                ? "bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300" 
-                : "bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300"
+                ? "bg-blue-600 text-white dark:bg-blue-900/50 dark:text-blue-200" 
+                : "bg-green-600 text-white dark:bg-green-900/50 dark:text-green-200"
             }`}>
               {project.projectType === "professional" ? t('projectsPage.professional') : t('projectsPage.personal')}
             </span>
             {project.workPeriod ? (
-              <span className="text-sm opacity-70 font-medium text-gray-600 dark:text-gray-400">{project.workPeriod}</span>
+              <span className="text-sm font-medium !text-foreground">{project.workPeriod}</span>
             ) : project.year && (
-              <span className="text-sm opacity-70 font-medium text-gray-600 dark:text-gray-400">{project.year}</span>
+              <span className="text-sm font-medium !text-foreground">{project.year}</span>
             )}
           </div>
           
           {project.disciplines?.length ? (
             <div className="flex flex-wrap gap-2 mb-3">
               {project.disciplines.map((discipline, index) => (
-                <span key={index} className="text-xs bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 px-2 py-1 rounded opacity-80">
+                <span key={index} className="text-xs bg-gray-400 text-white dark:bg-gray-800 dark:text-gray-200 px-2 py-1 rounded opacity-80">
                   {discipline}
                 </span>
               ))}
@@ -73,7 +73,7 @@ export default function ProjectCard({ project, priority = false }: { project: Pr
           ) : null}
           
           {translatedProject.description && (
-            <p className="text-sm opacity-80 line-clamp-2 text-gray-700 dark:text-gray-300">{translatedProject.description}</p>
+            <p className="text-sm line-clamp-2 !text-foreground">{translatedProject.description}</p>
           )}
         </div>
       </div>

@@ -4,7 +4,7 @@ import { useLanguage } from '@/contexts/LanguageContext';
 import { Project } from '@/lib/projects';
 import ProjectCard from './ProjectCard';
 import ImageGallery from './ImageGallery';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 
 interface PersonalProjectsPageProps {
   projects: Project[];
@@ -13,6 +13,23 @@ interface PersonalProjectsPageProps {
 export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPageProps) {
   const { t } = useLanguage();
   const [selectedProject, setSelectedProject] = useState<string>('all');
+  const [isDark, setIsDark] = useState(false);
+  
+  useEffect(() => {
+    const checkTheme = () => {
+      setIsDark(document.documentElement.classList.contains('dark'));
+    };
+    
+    checkTheme();
+    
+    const observer = new MutationObserver(checkTheme);
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['class']
+    });
+    
+    return () => observer.disconnect();
+  }, []);
 
   // Filter projects by categories
   const levelProjects = projects.filter(p => 
@@ -197,17 +214,18 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
   return (
     <div className="max-w-4xl mx-auto py-16 px-4">
       <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold mb-4 text-gray-900 dark:text-gray-100">{t('personalPage.title')}</h1>
-        <p className="text-lg opacity-70 max-w-2xl mx-auto text-gray-800 dark:text-gray-200">
-          {t('personalPage.description')}
-        </p>
+        <h1 className="text-4xl font-bold mb-4 !text-foreground">{t('personalPage.title')}</h1>
+        <p 
+          className="text-lg opacity-70 max-w-2xl mx-auto"
+          dangerouslySetInnerHTML={{ __html: t('personalPage.description') }}
+        />
       </div>
 
       {/* Levels Gallery Section */}
       <section className="mb-16">
         <div className="flex items-center gap-3 mb-6">
           <div className="text-2xl">🏛️</div>
-          <h2 className="text-2xl md:text-3xl font-bold">Levels Gallery</h2>
+          <h2 className="text-2xl md:text-3xl font-bold !text-foreground">Levels Gallery</h2>
         </div>
         
         {/* Project Filter Buttons */}
@@ -220,7 +238,7 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
                 : 'bg-gray-100 hover:bg-gray-200 dark:bg-gray-700 dark:hover:bg-gray-600 text-gray-700 dark:text-gray-300'
             }`}
           >
-            All Projects ({Object.values(levelGalleryData).flatMap(p => p.images).length})
+            All Projects
           </button>
           
           {Object.entries(levelGalleryData).map(([key, project]) => (
@@ -233,27 +251,13 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
                   : 'bg-gray-100 hover:bg-gray-200 dark:bg-gray-700 dark:hover:bg-gray-600 text-gray-700 dark:text-gray-300'
               }`}
             >
-              {project.name} ({project.images.length})
+              {project.name}
             </button>
           ))}
         </div>
 
-        {/* Current Selection Display */}
-        <div className="mb-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-blue-50 dark:bg-blue-900/20 text-blue-800 dark:text-blue-300 rounded-full text-sm">
-            <span className="font-medium">
-              {selectedProject === 'all' 
-                ? 'Showing All Projects' 
-                : `Showing: ${levelGalleryData[selectedProject as keyof typeof levelGalleryData]?.name}`
-              }
-            </span>
-            <span className="text-xs opacity-75">
-              ({getDisplayImages().length} images)
-            </span>
-          </div>
-        </div>
         
-        <div className="frosted-glass-static rounded-2xl p-4 transition-all duration-300 hover:shadow-lg border border-green-500/20 hover:border-green-500/40">
+        <div className="frosted-glass-static rounded-2xl p-6 transition-all duration-300 hover:shadow-lg border border-green-500/20 hover:border-green-500/40" style={{ overflow: 'visible', isolation: 'isolate', position: 'relative', zIndex: 1 }}>
           <ImageGallery images={getDisplayImages()} key={selectedProject} />
         </div>
       </section>
@@ -262,7 +266,7 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
       <section className="mb-16">
         <div className="flex items-center gap-3 mb-6">
           <div className="text-2xl">🎮</div>
-          <h2 className="text-2xl md:text-3xl font-bold">Projects</h2>
+          <h2 className="text-2xl md:text-3xl font-bold !text-foreground">Projects</h2>
         </div>
         <div className="grid gap-6">
           {/* Level Design Projects */}
@@ -281,7 +285,7 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
       <section className="mb-16">
         <div className="flex items-center gap-3 mb-6">
           <div className="text-2xl">🎨</div>
-          <h2 className="text-2xl md:text-3xl font-bold">3D Models</h2>
+          <h2 className="text-2xl md:text-3xl font-bold !text-foreground">3D Models</h2>
         </div>
         <div className="grid gap-6">
           {modelProjects.map((project) => (
@@ -294,12 +298,12 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
       <section className="mb-16">
         <div className="flex items-center gap-3 mb-6">
           <div className="text-2xl">📋</div>
-          <h2 className="text-2xl md:text-3xl font-bold">Game Design Documents</h2>
+          <h2 className="text-2xl md:text-3xl font-bold !text-foreground">{t('personalPage.gddSectionTitle')}</h2>
         </div>
         <div className="frosted-glass-static rounded-2xl p-6 transition-all duration-300 hover:shadow-lg border border-purple-500/20 hover:border-purple-500/40">
           <div className="text-center mb-6">
-            <p className="text-lg text-gray-600 dark:text-gray-400">
-              Collection of game design documentation and concept papers
+            <p className="text-lg" style={{ color: isDark ? '#d1d5db' : '#374151' }}>
+              {t('personalPage.gddSectionDesc')}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -312,10 +316,10 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
             >
               <div className="text-center">
                 <div className="text-5xl mb-4">📄</div>
-                <h3 className="font-semibold text-lg mb-2 text-purple-700 dark:text-purple-300">Dream from Suffering</h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">Horror-themed game design concept</p>
+                <h3 className="font-semibold text-lg mb-2" style={{ color: isDark ? 'white' : 'black' }}>{t('personalPage.dreamFromSuffering.title')}</h3>
+                <p className="text-sm" style={{ color: isDark ? '#d1d5db' : '#374151' }}>{t('personalPage.dreamFromSuffering.description')}</p>
                 <div className="mt-4 px-3 py-1 bg-purple-100 dark:bg-purple-800/30 text-purple-700 dark:text-purple-300 text-xs rounded-full inline-block">
-                  Completed
+                  {t('personalPage.dreamFromSuffering.status')}
                 </div>
               </div>
             </a>
@@ -329,10 +333,10 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
             >
               <div className="text-center">
                 <div className="text-5xl mb-4">📄</div>
-                <h3 className="font-semibold text-lg mb-2 text-blue-800 dark:text-blue-300">Random Party</h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">Party game mechanics and systems</p>
-                <div className="mt-4 px-3 py-1 bg-blue-100 dark:bg-blue-800/30 text-blue-800 dark:text-blue-300 text-xs rounded-full inline-block">
-                  Completed
+                <h3 className="font-semibold text-lg mb-2" style={{ color: isDark ? 'white' : 'black' }}>{t('personalPage.randomParty.title')}</h3>
+                <p className="text-sm" style={{ color: isDark ? '#d1d5db' : '#374151' }}>{t('personalPage.randomParty.description')}</p>
+                <div className="mt-4 px-3 py-1 bg-blue-500 text-white dark:bg-blue-800/30 dark:text-blue-300 text-xs rounded-full inline-block">
+                  {t('personalPage.randomParty.status')}
                 </div>
               </div>
             </a>
@@ -346,10 +350,10 @@ export default function PersonalProjectsPageNew({ projects }: PersonalProjectsPa
             >
               <div className="text-center">
                 <div className="text-5xl mb-4">📄</div>
-                <h3 className="font-semibold text-lg mb-2 text-green-800 dark:text-green-300">RetroFuture</h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">Retro-futuristic game design document</p>
+                <h3 className="font-semibold text-lg mb-2" style={{ color: isDark ? 'white' : 'black' }}>{t('personalPage.retroFuture.title')}</h3>
+                <p className="text-sm" style={{ color: isDark ? '#d1d5db' : '#374151' }}>{t('personalPage.retroFuture.description')}</p>
                 <div className="mt-4 px-3 py-1 bg-green-100 dark:bg-green-800/30 text-green-800 dark:text-green-300 text-xs rounded-full inline-block">
-                  Completed
+                  {t('personalPage.retroFuture.status')}
                 </div>
               </div>
             </a>
